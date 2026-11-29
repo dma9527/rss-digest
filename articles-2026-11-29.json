@@ -1,0 +1,83 @@
+[
+  {
+    "title_en": "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser",
+    "title_cn": "在浏览器中解码和播放 4K UHD 蓝光光盘",
+    "summary_cn": "大型语言模型（LLMs）是一项令人惊叹的技术。它们使作者能够将那些看似愚蠢、实现起来困难重重，但在技术上可行的想法，转化为虽然可能依旧显得“愚蠢”，但却具备实际功能的初步概念验证。这意味着LLMs极大地降低了将复杂设想付诸实践的门槛，让许多原本难以启动的项目得以快速原型化，展现出其在创新实现上的强大潜力。",
+    "source": "jayd.ml",
+    "url": "https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在你的Commodore 64上安装应用程序",
+    "summary_cn": "这篇文章带我们回到1986年，揭示了如何在Commodore 64上安装程序（当时称“programs”而非“apps”）的独特过程。那时，获取新程序的唯一途径是购买《COMPUTE!’s Gazette》和《RUN》等科技杂志，你甚至需要去书店碰运气，祈祷杂志没有售罄。这与现代便捷的“一键安装”方式形成鲜明对比，生动展现了复古计算机时代软件获取与安装的“古早味”。",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Cryptography in the Age of AI",
+    "title_cn": "人工智能时代的密码学",
+    "summary_cn": "有传闻称，人工智能实验室掌握了可能过于危险而无法公开发表的加密学研究成果。支持这一猜测的证据之一是，在近期公布的、由AI辅助完成证明的数学领域列表中，加密学明显缺席。尽管这些证据增加了怀疑，但文章也强调，辅助性证据并非确凿的证明，并提及公开领域的一些已知事实。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Dario Amodei",
+    "title_cn": "达里奥·阿莫迪",
+    "summary_cn": "由于未提供文章内容，无法生成摘要。",
+    "source": "geohot.github.io",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Piracy on the Amiga: a memoir",
+    "title_cn": "Amiga 盗版回忆录",
+    "summary_cn": "作者此前曾撰写关于 C-64 电脑盗版的回忆录，收到读者反馈称 Amiga 平台上的盗版现象可能更为普遍。为了回应这一观点，作者在本篇博文中将深入探讨 Amiga 电脑的盗版历史及其所带来的影响。文章将揭示那个时代软件盗版的广泛程度，并分析其对个人、用户群体及整个游戏和软件产业的深远意义。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss&utm_medium=rss&utm_campaign=piracy-on-the-amiga-a-memoir",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "An elementary refutation of ETH",
+    "title_cn": "对ETH的一个初等反驳",
+    "summary_cn": "一个月前，Anthropic和OpenAI相继发布了指数时间假设（ETH）不成立的证明。如今，Noam Mazor和Rafael Pass也提出了一项全新的、更初等且独立的证明，进一步驳斥了ETH。他们的18页论文为这一计算机科学中的核心理论假设提供了又一有力的反驳证据。这篇博文旨在介绍这项最新的学术进展，突显对ETH持续进行的深入研究与探讨。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Just pick the smarter model",
+    "title_cn": "Just pick the smarter model",
+    "summary_cn": "处理失败",
+    "source": "seangoedecke.com",
+    "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "Ladybird Is Now in Alpha",
+    "title_cn": "Ladybird Is Now in Alpha",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://ladybird.org/posts/alpha/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "Block designs as matrices",
+    "title_cn": "Block designs as matrices",
+    "summary_cn": "处理失败",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/",
+    "score": 0,
+    "angle": ""
+  }
+]
