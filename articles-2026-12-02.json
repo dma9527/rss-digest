@@ -1,0 +1,137 @@
+[
+  {
+    "title_en": "Warren Buffett Dies at 96",
+    "title_cn": "沃伦·巴菲特逝世，享年96岁",
+    "summary_cn": "传奇投资巨头、慈善家沃伦·巴菲特于96岁高龄去世，其执掌的伯克希尔·哈撒韦公司公布了这一消息。巴菲特在六十年里创造了近20%的年化复合回报率，其传奇一生和投资智慧将深远影响后世。",
+    "source": "daringfireball.net",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+    "score": 10,
+    "angle": "我们还能复制他的成功吗？普通人如何开启人生第一笔投资？"
+  },
+  {
+    "title_en": "Michael Caine Dies at 93",
+    "title_cn": "迈克尔·凯恩于93岁去世",
+    "summary_cn": "传奇英国演员迈克尔·凯恩于周二在伦敦家中去世，享年93岁。他出身战后贫困，凭借独特的内敛演技出演了《阿尔菲》、《汉娜姐妹》以及克里斯托弗·诺兰版《蝙蝠侠》中的管家阿尔弗雷德等超百部经典电影。",
+    "source": "daringfireball.net",
+    "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
+    "score": 8,
+    "angle": "可以从“诺兰版《蝙蝠侠》中永远的管家阿尔弗雷德去世”或“盘点那些陪伴我们长大的经典老戏骨”切入，结合电影剧照引发影迷的情怀杀和集体悼念。"
+  },
+  {
+    "title_en": "Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?",
+    "title_cn": "苹果TV 4K加4台HomePod能取代真正的回音壁吗？",
+    "summary_cn": "本文评测了由Apple TV 4K连接双大HomePod与双HomePod mini组成的四扬声器家庭影院系统。测试重点涵盖安装怪癖、低音表现、空间音频及全屋音响效果，对比分析这套价值千元的高端无线系统能否真正击败传统回音壁。",
+    "source": "daringfireball.net",
+    "url": "https://www.youtube.com/watch?v=2TFjTjwoOdc",
+    "score": 8,
+    "angle": "打造沉浸式家庭影院！抛弃传统回音壁，用4个HomePod组装苹果全家桶音响到底爽不爽？1万元预算的土豪玩法大公开，果粉闭眼冲还是智商税？"
+  },
+  {
+    "title_en": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
+    "title_cn": "腐败的国际足联可能取消颁给腐败特朗普的荒谬和平奖",
+    "summary_cn": "国际足联主席因凡蒂诺去年曾向特朗普颁发了该组织首届“和平奖”，此举引发争议。目前，国际足联已成立委员会审查该奖项的合理性，这个仅存在了一届的奖项面临被取消的命运。",
+    "source": "daringfireball.net",
+    "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
+    "score": 7,
+    "angle": "从“国际足联魔幻操作”切入，吐槽体育组织如何拍马屁翻车，以“特朗普刚拿奖就要被取消”的戏剧性八卦吸引眼球。"
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在Commodore 64上安装应用程序",
+    "summary_cn": "本文带你梦回1986年，体验复古电脑Commodore 64的“装机”过程。在没有应用商店的年代，人们需要去书店买杂志来获取程序代码，感受浓浓的极客情怀与时代局限。",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 7,
+    "angle": "穿越回1986年买杂志“手敲代码”装软件？带你体验祖辈们的极客快乐！"
+  },
+  {
+    "title_en": "ty 1.0",
+    "title_cn": "ty 1.0 发布",
+    "summary_cn": "知名开发工具团队 Astral 推出了 Python 快速类型检查工具 ty 1.0，并推荐用于生产环境。该工具已成为 OpenAI 的默认类型检查器，内部迁移显示其速度提升了 24 倍，峰值内存减少了 73%。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "AT Protocol: The Spaces Public Beta is Now Live",
+    "title_cn": "Spaces公开测试版现已上线",
+    "summary_cn": "去中心化社交协议 AT Protocol（Bluesky背后的技术标准）宣布推出全新功能“Spaces”的公开测试版。打破了以往所有发布内容均为完全公开的限制，首次引入了私密及选择性共享的数据模型，极大地扩展了开放社交网络的应用边界。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Quoting Josh Dunsterville",
+    "title_cn": "引用约什·邓斯特维尔",
+    "summary_cn": "这是一则带有讽刺意味的推文，吐槽了当前科技公司（特别是马斯克旗下企业）频繁且混乱的更名现象。文中以“Grok Build”为例，调侃了Cursor、SpaceXAI、xAI等品牌名称和产品线让人眼花缭乱的演变过程。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆",
+    "title_cn": "Meross MS700、MS220与MSH450P智能家居套装 ★⯪☆☆☆",
+    "summary_cn": "本文评测了Meross推出的全新智能家居网关MSH450P及相关设备MS700和MS220。经过长期体验，作者认为该系列产品设计拙劣、使用体验差，且无法与Home Assistant良好集成，因此不予推荐。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Magnavox Odyssey 2: 1978-1984",
+    "title_cn": "1978-1984",
+    "summary_cn": "本文探讨了第二代游戏机Magnavox Odyssey 2在美欧市场的奇特现象。尽管它创下了销售200万台的不俗战绩，但作者发现它在成长记忆中却几乎毫无存在感，是一台被严重低估的复古游戏主机。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/magnavox-odyssey-2-overlooked-game-console/?utm_source=rss&utm_medium=rss&utm_campaign=magnavox-odyssey-2-overlooked-game-console",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "title_cn": "Datasette 中导入大型 CSV 文件（Datasette 圣诞日历第一天）",
+    "summary_cn": "本文介绍了开源项目 Datasette 在今年推出的全新大文件 CSV 导入功能。作者通过“圣诞日历”的形式，在 12 月每天发布一段短视频，集中展示 Datasette 及其插件生态中的各种实用新特性，帮助用户更好地了解和使用该工具。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette 1.0a46",
+    "title_cn": "datasette 1.0a46 版本发布",
+    "summary_cn": "Datasette 1.0a46 版本正式发布！本次更新带来了重磅的“大文件 CSV 导入”功能，并优化了行页面的外键关联展示，让开发者处理和探索大型数据表格变得更加高效便捷。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Chipping away at the Extended Riemann Hypothesis",
+    "title_cn": "攻克广义黎曼猜想",
+    "summary_cn": "黎曼猜想及其推广形式一直是数学界的圣杯。在解决了前两级阶梯后，数学家的目光转向了第三级阶梯——扩展黎曼猜想（ERH）。本文简要介绍了这一数论领域的最新前沿进展，展现了数学家们向这一终极难题发起的不懈挑战。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/01/quasi-erh/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "The Rot-Bomb Bubble",
+    "title_cn": "腐烂炸弹泡沫",
+    "summary_cn": "本文作者推广了其付费新闻通讯的订阅服务，提供年付和季付等不同优惠选项，鼓励感兴趣的读者通过提供的链接进行付费订阅，以获取更多优质深度内容。",
+    "source": "wheresyoured.at",
+    "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "NYC’s venture capitalists need to love themselves",
+    "summary_cn": "处理失败",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 0,
+    "angle": ""
+  }
+]
