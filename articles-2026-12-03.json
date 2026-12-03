@@ -1,0 +1,200 @@
+[
+  {
+    "title_en": "Lawmakers Probe Data Security at ID Verification Firms",
+    "title_cn": "议员们对身份验证公司的 数据安全性展开调查",
+    "summary_cn": "美国参众两院正对多家主流身份验证公司的安全与隐私做法展开调查。此前，IDScan.net发生数据泄露，导致美加两国超1.53亿张驾照数字扫描件曝光。同时，研究发现许多自助终端供应商未公开图像处理与保留政策，引发隐私担忧。",
+    "source": "krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "score": 8,
+    "angle": "你的驾照可能正在裸奔！美加1.53亿人数据泄露，手把手教你如何防范身份信息被盗用。"
+  },
+  {
+    "title_en": "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers",
+    "title_cn": "黄仁勋闭门听证会面对议员的完整准备声明",
+    "summary_cn": "本文披露了英伟达CEO黄仁勋在闭门国会听证会上的部分准备声明。他在发言中主动回应了关于“Megaspeed”芯片违规转运及与Alice Huang个人关系的质疑，坚决强调英伟达始终严格遵守各项出口管制与国家安全法律。",
+    "source": "daringfireball.net",
+    "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+    "score": 8,
+    "angle": "标题可聚焦于“黄仁勋闭门听证会首度开麦/正面回应争议”，切入点可结合八卦与科技巨头的危机公关，以“顶流CEO如何自证清白”或“扒一扒黄仁勋国会发言直面质疑”吸引眼球，满足网友对科技大佬吃瓜与硬核反击的好奇心。"
+  },
+  {
+    "title_en": "Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee",
+    "title_cn": "黄仁勋接受众议院外交事务委员会闭门听证访谈记录的五大要点",
+    "summary_cn": "本文披露了英伟达CEO黄仁勋在国会众议院外交事务委员会听证会上的访谈记录。作为AI芯片帝国的掌门人，黄仁勋在面对议员质询时，竟对公司核心业务的关键细节表示“记不清了”，引发外界广泛关注。",
+    "source": "daringfireball.net",
+    "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+    "score": 8,
+    "angle": "拆解大佬的“听证会生存法则”！英伟达掌门人黄仁勋面对国会灵魂拷问，居然频频“失忆”？带你看懂科技巨头高管面对监管时的应对名场面，普通人也能学到职场应对高压的顶级话术！"
+  },
+  {
+    "title_en": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
+    "title_cn": "信箱物联网——ZG-102ZM 评测 ★★★☆☆",
+    "summary_cn": "本文评测了一款售价仅3英镑的超便宜Zigbee振动传感器——Hobeian ZG-102ZM。它体积极小，使用两节AAA电池，可完美接入Home Assistant。主要用于检测快递员投递信件或包裹的震动，实现信箱物联网。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+    "score": 8,
+    "angle": "打造百元内智能家居！花30元把普通信箱改成“物联网快递柜”，再也不用下楼白跑一趟了，Home Assistant保姆级联动教程！"
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在你的Commodore 64上安装一个应用程序",
+    "summary_cn": "本文带你梦回1986年，体验复古电脑Commodore 64的“装机”全过程。在没有应用商店的年代，你需要去书店买杂志，通过手输代码或磁带加载来获取并运行新程序，感受别样的极客复古浪漫。",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 8,
+    "angle": "现代打工人穿越回1986年买书“手敲代码”装软件是一种什么体验？用赛博朋克或反向消费主义的视角，吐槽当代App Store太方便，引发关于“得来太易就不珍惜”的情怀共鸣。"
+  },
+  {
+    "title_en": "Quoting Matthew Prince",
+    "title_cn": "引用马修·普林斯",
+    "summary_cn": "Cloudflare首席执行官马修·普林斯发出紧急警告，呼吁不应忽视或低估当前局势。他透露加密系统亟需升级至后量子（或后AI）标准，虽然细节尚未完全公开，但这事关重大且刻不容缓。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette Charts: Datasette Advent Day 2",
+    "title_cn": "Datasette倒计时第二天",
+    "summary_cn": "本文介绍了Datasette的新插件“Datasette Charts”，它能根据数据形态自动推荐图表。作者通过棕色鹈鹕的观测数据录制了演示视频，展示了如何利用地图、折线图、柱状图及日历热力图等多种方式轻松探索和可视化数据。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Christopher Nolan on Michael Caine",
+    "title_cn": "克里斯托弗·诺兰谈迈克尔·凯恩",
+    "summary_cn": "著名导演克里斯托弗·诺兰近日深情回忆了与传奇演员迈克尔·凯恩的合作经历。他和妻子艾玛·托马斯都认为能与凯恩共事是无与伦比的幸运，并盛赞凯恩将无与伦比的个人魅力与同理心完美融合，这种跨越银幕连结全世界的能力堪称“魔法”。",
+    "source": "daringfireball.net",
+    "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "The rehabilitation of a curve",
+    "title_cn": "一条曲线的名誉恢复",
+    "summary_cn": "美国国家安全局（NSA）近期呼吁尽快采用后量子加密，并特别推荐使用P-384曲线。本文简要探讨了这一技术细节背后鲜为人知且有趣的故事，揭示了密码学中这条特定曲线从备受争议到被重新重视的转变过程。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Privacy horse trading",
+    "title_cn": "隐私权打折交易",
+    "summary_cn": "本文探讨了数据隐私中的权衡问题，指出判断某项数据是否属于受保护的健康信息（PHI）不能脱离具体背景。数据隐私的本质往往是多方博弈和交换的结果，需要结合整个数据集的合规性综合考量。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Prepper Cryptography",
+    "title_cn": "厄运准备者密码学",
+    "summary_cn": "美国国家安全局（NSA）敦促各方尽快过渡到后量子密码学。作者推测，这或许并非因为量子计算机即将问世，而是因为有传言称数学领域取得了突破，可能使普通计算机也能破解现有的加密方法。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Anthropic & OpenAI should release their secret internal models",
+    "title_cn": "Anthropic和OpenAI应该公开他们秘密的内部模型",
+    "summary_cn": "本文借用历史名言，呼吁AI巨头Anthropic和OpenAI打破技术壁垒，公开其内部保密的先进AI模型。文章认为，实现真正的行业透明度、有效把控发展节奏以及确保AI对齐，必须以核心技术的开源与共享为前提。",
+    "source": "dwarkesh.com",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "A(I)rt-Directed Blog Posts",
+    "title_cn": "AI驱动的个性化博客排版艺术",
+    "summary_cn": "本文探讨了为每篇博客文章量身定制独特设计的“艺术指导”排版理念。结合AI技术，这种告别千篇一律、注重视觉叙事的个性化设计正在回归，为网页文章带来独特的视觉魅力与沉浸式阅读体验。",
+    "source": "blog.jim-nielsen.com",
+    "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Apple IIGS discontinued December 1992",
+    "title_cn": "苹果 IIGS 于 1992 年 12 月停产",
+    "summary_cn": "Apple IIGS于1986年9月发布，是苹果II系列电脑的最后一款机型。这款电脑在复古电脑爱好者和评论家中都引发了极大的争议与讨论，并在1992年12月正式走到了历史的终点。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/apple-iigs-released-september-1986/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iigs-released-september-1986",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "纽约的风险投资人需要学会自爱",
+    "summary_cn": "本文指出纽约风险投资人普遍存在自卑心理，盲目寻求并讨好那些敌视纽约的硅谷大亨的认可。作者呼吁纽约VC们重拾自信，停止自我贬低，展现这座全球顶尖城市科技圈应有的风骨与独立性。",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette 1.0a47",
+    "title_cn": "datasette 1.0a47 版本发布",
+    "summary_cn": "Datasette 1.0a47 版本带来多项实用更新。新版本优化了表格页面中多对一与多对多行数据的展示方式，并支持用户自由调整表格中列的显示顺序（包括交叉混合关联列），进一步提升了数据查看的灵活性与体验。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+    "title_cn": "插画的一年（2026版）（2026年12月3日）",
+    "summary_cn": "本文分享了作者对2026年插画年度回顾的思考，内容涵盖艺术创作、趣闻杂谈、版权与政治争议、近期图书出版物及个人公开行程等多元化资讯，展现了作者独特的观察视角与丰富的创作生活。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "PURL and VERS in Practice",
+    "title_cn": "PURL 与 VERS 的实际应用",
+    "summary_cn": "本文探讨了在 Ruby 和 Go 语言中实现 PURL 和 VERS 规范时，遇到的编码、命名、相等性判断以及版本范围等实际问题，分享了开发者在处理软件构件标识和版本匹配时的经验与挑战。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Stable element ids in blog article lists",
+    "title_cn": "博客文章列表中的稳定元素 ID",
+    "summary_cn": "本文记录了作者对其个人博客网站生成机制的一次小修补。作者重构了一个将标签与文章字典转换为Org模式语法树的“临时”函数，优化了标签和文章列表的结构，提升了网站生成的稳定性和效率。",
+    "source": "entropicthoughts.com",
+    "url": "https://entropicthoughts.com/stable-element-ids-in-article-list",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Regular primes",
+    "title_cn": "规律素数",
+    "summary_cn": "本文探讨了伯努利数在数学中的神奇应用，特别是它与困扰数学界多年的“费马大定理”之间的紧密联系，带读者一窥数论中隐藏的奇妙规律与数学之美。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "The invariant subspace problem",
+    "title_cn": "不变子空间问题",
+    "summary_cn": "本文探讨了泛函分析领域中具有挑战性的数学难题——“不变子空间问题”。文章基于作者早年对该领域的学术兴趣，简要提及了巴拿赫空间等高等数学概念，展现了数学统一框架下的理论探索。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+    "title_cn": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+    "summary_cn": "处理失败",
+    "source": "devblogs.microsoft.com/oldnewthing",
+    "url": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/",
+    "score": 0,
+    "angle": ""
+  }
+]
