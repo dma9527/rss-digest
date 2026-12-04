@@ -1,0 +1,119 @@
+[
+  {
+    "title_en": "Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆",
+    "title_cn": "应急收音机+太阳能+手摇发电 = DAB376BT ★★★⯪☆",
+    "summary_cn": "本文测评了一款集合太阳能、手摇发电和USB-C充电的DAB376BT多功能应急收音机。内置5000毫安大电池，支持DAB与FM广播。作者调侃政府的“做好准备”号召，将其转化为一次网购应急装备的趣味体验。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/",
+    "score": 8,
+    "angle": "以“囤货/末日生存”或“网购智商税vs实用防灾好物”切入，抓住年轻人对极端天气或突发状况的好奇心，测评其手摇发电和太阳能充电功能到底鸡肋还是真香。"
+  },
+  {
+    "title_en": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+    "title_cn": "被过滤掉的 NaN 梯度是如何变成 NaN 权重的",
+    "summary_cn": "本文探讨了PyTorch自动混合精度（AMP）训练中一个反直觉的现象。作者发现在特定情况下，原本应被 `GradScaler` 过滤掉的非有限（NaN）梯度，最终竟然导致了模型权重变成 NaN，引发了对底层机制的反思。",
+    "source": "gilesthomas.com",
+    "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "Visualizing post-quantum key sizes",
+    "title_cn": "可视化后量子密钥的大小",
+    "summary_cn": "本文通过将当前密钥与后量子密钥（如ML-KEM-768）转化为Base64编码并生成二维码，直观地对比了它们的体积大小。这种视觉化的方式生动展现了后量子密码学时代密钥显著增大的趋势。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Icewind Dale",
+    "title_cn": "[冰风谷]",
+    "summary_cn": "[本文回顾了经典“无限引擎”RPG游戏。面对《博德之门2》等作品开局时庞大而繁杂的选择，玩家有时会感到无所适从和压力，这也折射出玩家在多重任务与快节奏生活下的注意力分散困境。]",
+    "source": "filfre.net",
+    "url": "https://www.filfre.net/2026/12/icewind-dale/",
+    "score": 5,
+    "angle": "[无]"
+  },
+  {
+    "title_en": "November sponsors-only newsletter",
+    "title_cn": "11月赞助者专属简报",
+    "summary_cn": "本文介绍了作者最新的11月赞助者专属月度简报内容，涵盖了AI代码峰会上的大模型拐点、大模型对工程影响的深度探讨、Claude Fable 5.2的使用体验，以及编程智能体的外部沙箱技术等前沿科技话题。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/4/november/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
+    "title_cn": "快与慢的监管（2026年12月4日）",
+    "summary_cn": "本文探讨了竞争与执法如何相互强化，实现“快与慢”的有效监管。同时分享了关于密码学、加拿大秘密警察、瑞士文件共享、电子产品假冒伪劣以及冰岛海盗政治等多元且有趣的科技与社会观察链接。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/04/quick-fixes/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+    "title_cn": "为什么大型制药公司放弃了抗生素？",
+    "summary_cn": "抗生素曾被誉为20世纪最重要的医学发现之一，拯救了无数人的生命。然而，现代大型制药公司却纷纷选择放弃抗生素的研发。这背后究竟是因为无利可图、研发周期长，还是面临着耐药性等更深层的危机？",
+    "source": "construction-physics.com",
+    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Premium: The Applied Digital Files",
+    "title_cn": "Applied Digital 的拆分谜局",
+    "summary_cn": "尽管同时经营AI数据中心租赁与AI算力销售业务，它却通过与EKSO Bionics合并，将云业务剥离成立了一家名为ChronoScale的独立公司。",
+    "source": "wheresyoured.at",
+    "url": "https://www.wheresyoured.at/premium-the-applied-digital-files/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "The death star that blew up IBM’s hard drive business",
+    "title_cn": "摧毁IBM硬盘业务的“死星”",
+    "summary_cn": "2002年底，曾推出行业顶尖Deskstar硬盘并拯救了西部数据的IBM悄然退出硬盘市场。这款被戏称为“死星”的产品，最终成为了压垮IBM硬盘业务的致命导火索。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/the-death-star-that-killed-ibms-hard-drive-business/?utm_source=rss&utm_medium=rss&utm_campaign=the-death-star-that-killed-ibms-hard-drive-business",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "I Have Post-Quantum Depression",
+    "title_cn": "我患上了后量子抑郁症",
+    "summary_cn": "作者对当前科技圈和社交媒体上关于“量子加密将彻底摧毁网络安全”的极端言论感到厌烦。特别是Anthropic公司成功操控了这一舆论风向，让整个行业为其言论买单，这种现象让作者感到十分沮丧和无奈。",
+    "source": "miguelgrinberg.com",
+    "url": "https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "title_cn": "在 Datasette 中创建表与数据录入（Datasette 圣诞日历第三天）",
+    "summary_cn": "本文介绍如何在 Datasette 中轻松创建和修改数据表、进行数据的插入与更新，并设置外键及多对多关系。同时，文章展示了新功能——为表格设置标签列，进一步提升了数据管理与展示的便捷性。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Conjugacy class sizes",
+    "title_cn": "共轭类的大小",
+    "summary_cn": "本文介绍了群论中的核心概念——共轭元素与共轭类。当群中存在元素能通过特定公式相互转化时，它们便属于同一个共轭类。文中对比了阿贝尔群（交换群）中每个元素自成一类的简单性，暗示了更一般群结构中复杂的数学性质。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/04/markel-s3/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "AI mathematics does not rely on brute force",
+    "title_cn": "AI mathematics does not rely on brute force",
+    "summary_cn": "处理失败",
+    "source": "seangoedecke.com",
+    "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+    "score": 0,
+    "angle": ""
+  }
+]
