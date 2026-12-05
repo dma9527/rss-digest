@@ -1,0 +1,110 @@
+[
+  {
+    "title_en": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+    "title_cn": "加州人拥有绕过客服聊天机器人的法定权利（2026年12月5日）",
+    "summary_cn": "本文分享了多元化网络链接，重点关注加州立法赋予消费者绕过人工智能客服聊天机器人的法定权利。作者犀利指出AI常被用于敷衍工作，并随文推荐了女同羊、披头士骨灰等趣味冷知识与近期活动安排。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+    "score": 8,
+    "angle": "从“每次被AI客服气死”的痛点切入，分享加州立法“一键转人工”的硬核维权爽文，顺便吐槽那些让人崩溃的智障机器人，引发打工人与消费者的强烈共鸣。"
+  },
+  {
+    "title_en": "Jensen Huang’s Week Before Congress Went Terribly",
+    "title_cn": "英伟达CEO黄仁勋在国会听证会前的悲惨一周",
+    "summary_cn": "本文聚焦英伟达CEO黄仁勋出席参议院银行委员会听证会前的戏剧性事件。通过一段76秒的视频片段及文字记录，展示了政商高层间的互动细节，引发公众对科技巨头与政治监管关系的关注。",
+    "source": "daringfireball.net",
+    "url": "https://x.com/Acyn/status/2128521225047790006",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+    "title_cn": "《搞笑还是毁灭——喜剧如何运作以及为何重要》乔尔·莫里斯著 ★★★★☆",
+    "summary_cn": "本书深入剖析了喜剧的基本结构与运作原理，犹如一本探讨烹饪化学却不教煎蛋的美食书。它并不适合想要学习情景喜剧写作结构的新手，而是从理论层面全面解析了喜剧的本质及其对人类的重要意义。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Quoting Lawrence Lessig",
+    "title_cn": "引用劳伦斯·莱西格",
+    "summary_cn": "本文引用学者劳伦斯·莱西格的观点指出，社会默认大人物使用代笔是常态并习以为常，但这也引发了关于普通人为何不能同样借助外力的思考，探讨了信息时代背景下代笔与创作的社会认知差异。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "title_cn": "你好 Python 3.15，现在我们终于可以用 3.11 了",
+    "summary_cn": "本期 Talk Python 播客邀请了 Simon Willison 作为嘉宾，深入探讨了 Datasette Lite、Datasette Agent 以及 Python 版本迭代的有趣现实（如新版本发布与实际企业落后版本的对比）等热门技术话题。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "title_cn": "使用 Datasette Lite 在 WebAssembly 中运行 Datasette (Datasette 圣诞日历第四天)",
+    "summary_cn": "本文介绍了如何利用 WebAssembly 和 Pyodide 技术，通过 Datasette Lite 在浏览器端直接运行服务器端的 Datasette Python Web 应用。文章提供了一个视频教程，展示了该工具的功能及其应用价值。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+    "title_cn": "OpenAI将在1月底停用ChatGPT经典版App，但我至今没找到哪怕稍微令人满意的替代品",
+    "summary_cn": "OpenAI宣布将于2027年1月30日正式停用ChatGPT经典版App，引导用户迁移至新版应用。作者对此感到惋惜，并表示目前市场上还没有找到任何一款能让人感到满意的替代产品。",
+    "source": "daringfireball.net",
+    "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Cryptography rumors are getting more specific",
+    "title_cn": "密码学传闻变得越来越具体了",
+    "summary_cn": "近期关于密码学取得突破的传闻愈发具体。最初只是模糊地流传“加密被破解”，随后演变为“RSA和椭圆曲线加密（ECC）失效”，目前最新的传言指向某种能降低N比特椭圆曲线安全性的新算法。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Reading List 12/05/2026",
+    "title_cn": "2026年12月5日",
+    "summary_cn": "本期阅读清单涵盖多项全球重大议题，包括BAAJA法案正式立法、美国人口出现萎缩、中国实施机器人出口管制，以及台湾地区重返核电时代等，为您盘点近期影响深远的国际趋势与科技政策动向。",
+    "source": "construction-physics.com",
+    "url": "https://www.construction-physics.com/p/reading-list-12052026",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week in Package Management: 5 December 2026",
+    "title_cn": "2026年12月5日",
+    "summary_cn": "本文汇总了本周全球包管理领域的最新动态，涵盖了各大软件仓库的版本更新、安全漏洞预警以及相关的技术深度文章，帮助开发者及时掌握生态系统的变化与维护要点。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/05/this-week-in-package-management.html",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Quoting Joint statement from OpenAI and Anthropic",
+    "title_cn": "Quoting Joint statement from OpenAI and Anthropic",
+    "summary_cn": "处理失败",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "Tips for using cleaning floppies",
+    "title_cn": "Tips for using cleaning floppies",
+    "summary_cn": "处理失败",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/tips-for-using-cleaning-floppies/?utm_source=rss&utm_medium=rss&utm_campaign=tips-for-using-cleaning-floppies",
+    "score": 0,
+    "angle": ""
+  }
+]
