@@ -1,0 +1,56 @@
+[
+  {
+    "title_en": "Every Book I Read in the Last Year",
+    "title_cn": "我在过去一年里读过的每一本书",
+    "summary_cn": "作者分享了自己在过去一年中阅读74本书的经历，并解答了如何保持高阅读量的好奇。文章通过展示所有书籍的封面拼图，并进一步分析了虚构类与非虚构类书籍的阅读比例等具体数据。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+    "score": 8,
+    "angle": "以“一年狂读74本的打工人/学生党如何做到”为切入点，分享碎片化时间管理、电子书阅读器的使用心得，或者盘点年度最值得读的3本宝藏书籍，引发网友在评论区晒书单和共鸣。"
+  },
+  {
+    "title_en": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "title_cn": "一个用于分析 SQLite 数据的 AI 助手（Datasette 日历活动第 4 天）",
+    "summary_cn": "本文介绍了一款名为 Datasette Agent 的 AI 数据分析助手。它可以帮助用户轻松查询和探索 SQLite 数据库中的数据，并完美集成了图表生成功能，让数据分析和可视化变得前所未有地简单高效。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "If Europe does not support the ICC, then what good is Europe?",
+    "title_cn": "如果欧洲不支持国际刑事法院，那欧洲还有什么用？",
+    "summary_cn": "本文探讨了美国对国际刑事法院（ICC）发出的卑劣威胁与制裁。面对美国因涉嫌战争罪调查而对ICC施压及制裁的举动，文章质疑了欧洲在维护国际司法公正中应扮演的角色与立场。",
+    "source": "berthub.eu",
+    "url": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-llm 0.2a0",
+    "title_cn": "datasette-llm 0.2a0 版本发布",
+    "summary_cn": "datasette-llm 0.2a0 版本正式发布。安装 Datasette Agent 时将自动引入 datasette-llm 及底层 LLM 依赖。此次更新为 Datasette 新增了 `datasette llm` 子命令，支持直接使用标准 LLM 命令并简化了 API 密钥的配置流程。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Goldilocks and Elliptic Curve Cryptography",
+    "title_cn": "金发姑娘与椭圆曲线密码学",
+    "summary_cn": "本文探讨了椭圆曲线密码学（ECC）安全性预期的重大变化。长期以来，学术界认为n位元的ECC能提供n/2位的安全性，但最新传闻指出其实际安全级别可能降至n/3位，这将对当前广泛使用的密码系统产生深远影响。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Running Tenable and Qualys agents together at the same time",
+    "title_cn": "在同一台机器上同时运行 Tenable 和 Qualys 代理会发生什么？",
+    "summary_cn": "在同一台计算机上同时安装并运行两大主流漏洞扫描代理（Ténable 和 Qualys）时，它们究竟会冲突“打架”，还是能和平共处？文章引发了对企业安全工具兼容性的思考。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss&utm_medium=rss&utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time",
+    "score": 3,
+    "angle": ""
+  }
+]
