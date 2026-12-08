@@ -1,155 +1,155 @@
 [
   {
-    "title_en": "LLM UI Smells & How to Avoid Them",
-    "title_cn": "大模型UI的“坏味道”及如何避免",
-    "summary_cn": "本文探讨了类似AI文本套话的现象，指出在借助Claude等大模型进行UI设计时，也会出现明显的“AI感”模式与套路。文章收集并总结了这些大模型UI设计中的常见问题（坏味道），并给出了相应的避坑指南，帮助开发者和设计者摆脱千篇一律的AI审美。",
+    "title_en": "Who Paid for Your Assistant's Opinion?",
+    "title_cn": "谁为你的助手意见付了费？",
+    "summary_cn": "本文揭示了广告与宣传的本质长期一致，而现代智能机器则进一步将消费结账与信息推荐无缝融合，暗示了AI助手背后的商业利益操控与算法偏见问题，引发对数字时代信息独立性的深刻反思。",
+    "source": "simone.org",
+    "url": "https://simone.org/seeding/",
+    "score": 8,
+    "angle": "揭秘AI背后的“隐藏带货”套路！你问AI的推荐，可能是别人花钱买来的广告？教你如何识别AI助手的商业偏见，普通人如何避免被算法收割智商税。"
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在Commodore 64上安装一个应用程序",
+    "summary_cn": "本文带读者梦回1986年，幽默地重现了在经典复古电脑Commodore 64上获取和安装“程序”的全过程。当时没有应用商店或网络下载，人们只能去书店购买刊载代码的杂志，体验满满的年代感。",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 8,
+    "angle": "赛博考古与复古怀旧。以“当代年轻人穿越回1986年如何下载软件”为题，反向操作对比现代智能手机的便捷，制造反差萌与话题讨论度。"
+  },
+  {
+    "title_en": "Earshot: speech to text that stays on your device",
+    "title_cn": "留在你设备上的语音转文字工具",
+    "summary_cn": "本文介绍了一款名为Earshot的本地语音转文字工具。作者探讨了其在Mac等设备上的运行方式，突破了以往大模型体积过大无法在浏览器中流畅运行的限制，实现了高效、私密的语音实时转写体验。",
     "source": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-    "score": 8,
-    "angle": "盘点那些一眼能看出是AI生成的UI设计“雷区”！教你如何摆脱千篇一律的套路，让你的设计更有“人味”和高级感。"
-  },
-  {
-    "title_en": "The Raspberry Pi 5 can FINALLY go to sleep",
-    "title_cn": "树莓派 5 终于可以进入睡眠状态了",
-    "summary_cn": "树莓派 5 迎来了重大更新，正式支持“挂起至内存”（Suspend to RAM）睡眠功能。目前该功能已在搭载 BCM2712 芯片的 Pi 5、500 及计算模块 5 等设备上推出测试版，解决了长期以来无法真正休眠的痛点。",
-    "source": "jeffgeerling.com",
-    "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
-    "score": 8,
-    "angle": "实测树莓派5全新睡眠功能，功耗直降怎么玩？拯救吃灰派子！"
-  },
-  {
-    "title_en": "The New York Times Acquires Letterboxd for $330 Million",
-    "title_cn": "纽约时报以3.3亿美元收购电影社交平台Letterboxd",
-    "summary_cn": "纽约时报公司宣布以3.3亿美元收购热门电影社交与评分平台Letterboxd。此举旨在拓展其生活方式产品矩阵，迎合庞大且充满热情的电影爱好者群体，进一步巩固其在优质内容与用户习惯培养上的战略布局。",
-    "source": "daringfireball.net",
-    "url": "https://www.nytco.com/press/letterboxd/",
-    "score": 8,
-    "angle": "影视迷天塌了还是狂喜？《纽约时报》3.3亿收购Letterboxd，以后还能不能好好写影评了？"
-  },
-  {
-    "title_en": "Tesla and SpaceX End Merger Talks, for Now",
-    "title_cn": "特斯拉与SpaceX暂停合并谈判",
-    "summary_cn": "特斯拉与SpaceX的合并谈判目前陷入僵局。根据双方提交的监管文件显示，两家公司的董事会特别委员会在估值等核心条款上未能达成一致，决定暂时终止合并谈判。",
-    "source": "daringfireball.net",
-    "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60",
-    "score": 8,
-    "angle": "从“马斯克左手倒右手”的资本大戏切入，探讨如果宇宙最强车企和火箭公司真的合并会发生什么，满足普通吃瓜群众对科技巨头跨界联姻的好奇心。"
-  },
-  {
-    "title_en": "We Are Still Trying to Hire Software Engineers",
-    "title_cn": "我们依然在努力招聘软件工程师",
-    "summary_cn": "本文指出虽然AI能够替代初级甚至高级开发者的工作，但企业依然在极力招聘软件工程师。真正的痛点或许不在于技术本身，而是层层官僚主义的繁琐管理阻碍了真正的人才引进。",
-    "source": "idiallo.com",
-    "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
-    "score": 8,
-    "angle": "职场吐槽与求职反讽方向。以“AI号称能替代程序员，为什么公司还在疯狂招人？”切入，揭秘大厂招聘难的真正罪魁祸首——“中间管理层太冗余”，引发打工人共鸣与热议。"
-  },
-  {
-    "title_en": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
-    "title_cn": "智能时钟Pro Ultra - 迷你WiFi显示屏 ★★★★⯪",
-    "summary_cn": "本文评测了一款售价不到5元、支持WiFi且可通过USB-C供电的超迷你智能时钟显示屏。作者仅花3英镑便购入这款极具可玩性和改装潜力的小众电子产品，操作简便，性价比极高。",
-    "source": "shkspr.mobi",
-    "url": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
-    "score": 8,
-    "angle": "挖掘全网都在找的“电子宠物”！不到30块钱的桌面氛围感神器，还能自己动手爆改，学生党和工位打工人必备！"
-  },
-  {
-    "title_en": "A web app for running live transcription through Cohere Transcribe 2",
-    "title_cn": "一个用于通过 Cohere Transcribe 2 运行实时转录的网络应用",
-    "summary_cn": "Cohere 发布了全新的 Transcribe 2 语音转录模型，包含全尺寸和 nano 两个版本且遵循开源协议。作者借助 AI 快速开发了一个网页应用，为这些模型增加了实时转录功能。",
-    "source": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
     "score": 7,
-    "angle": "从“普通人如何用 AI 免费实现会议实时转录”切入，强调开源模型的强大与小白也能轻松上手的实用工具分享。"
+    "angle": "打工人/隐私党必备！不用上传云端、离线就能用的语音转文字神器来了，再也不用担心会议记录泄露！"
   },
   {
-    "title_en": "[Sponsor] Copilot Money",
-    "title_cn": "[赞助] Copilot Money",
-    "summary_cn": "Copilot Money是一款全平台个人财务管理应用，近期上线了基于AI的Money Assistant。它能自动整理交易、监控支出变化、回答退休规划等复杂财务问题，并承诺严格保护用户隐私，不出售或使用财务数据训练外部AI模型。",
-    "source": "daringfireball.net",
-    "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
-    "score": 5,
-    "angle": "[“告别记账痛苦！这款神仙AI帮我自动管钱，连退休规划都能问”——从打工人最头疼的“记账难、坚持难”切入，突出AI自动整理和查阅财务状况的懒人福音属性，引发共鸣并激发种草欲。]"
+    "title_en": "Life has seven secrets but I can only remember one at a time",
+    "title_cn": "生活有七个秘密，但我一次只能记住一个",
+    "summary_cn": "本文幽默地探讨了人类大脑容量有限、无法同时记住过多人生哲理的现象。通过自我调侃式的比喻，引发了读者对现代快节奏生活中信息过载和认知局限的共鸣与反思。",
+    "source": "experimental-history.com",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "score": 7,
+    "angle": "从“当代人的大脑内存告急”切入，结合当代年轻人“容易忘事”、“道理都懂但记不住”的职场/生活现状，引发共鸣并进行幽默解压。"
   },
   {
-    "title_en": "‘Down the Drain’",
-    "title_cn": "[付之东流]",
-    "summary_cn": "[博主Dr. Drang一向批评保罗·克鲁格曼博客中的图表制作粗糙，但这次他大加赞赏了一张由查尔斯·金德尔伯格创作的高质量图表，认为其不仅设计精良，而且极具呈现价值。]",
-    "source": "daringfireball.net",
-    "url": "https://leancrew.com/all-this/2026/12/down-the-drain/",
+    "title_en": "Atari’s earnings miss in December 1982",
+    "title_cn": "雅 Atari 在 1982 年 12 月的业绩未达预期",
+    "summary_cn": "1982年是雅 Atari（雅达利）的巅峰之年，销售额高达20亿美元，利润达3.2亿美元。然而好景不长，同年12月8日，其母公司华纳兄弟宣布预计第四季度业绩将出现大幅下滑，为辉煌的一年画上了黯淡的句号。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/ataris-earnings-miss-in-december-1982/?utm_source=rss&utm_medium=rss&utm_campaign=ataris-earnings-miss-in-december-1982",
     "score": 5,
-    "angle": "[无]"
+    "angle": ""
+  },
+  {
+    "title_en": "The Links We Leave Behind",
+    "title_cn": "我们留下的痕迹",
+    "summary_cn": "本文通过作者回忆2009年使用ADSL猫测试网络连接速度的旧事，展现了数字技术变迁中人们留下的时代印记，引发读者对过往科技生活与数字遗迹的怀念。",
+    "source": "it-notes.dragas.net",
+    "url": "https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Quoting Anthropic",
+    "title_cn": "引用 Anthropic",
+    "summary_cn": "Anthropic更新了其使用政策，宣布从即日起禁止用户使用Claude开发破解广泛使用的密码学的新方法或改进方法，亦禁止利用其解决密码安全所依赖的数学问题，以加强网络安全防护。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+    "score": 4,
+    "angle": ""
   },
   {
     "title_en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
     "title_cn": "具备推理能力、OpenAI端点及Datasette集成的LLM命令行工具（Datasette圣诞日历第7天）",
-    "summary_cn": "强大的推理能力和无缝的OpenAI端点集成，为开发者提供更高效的AI命令行交互体验。",
+    "summary_cn": "强大的推理能力、OpenAI端点支持以及与Datasette的深度集成，为开发者带来更高效的AI命令行体验。",
     "source": "simonwillison.net",
     "url": "https://simonwillison.net/2026/Dec/7/llm/",
     "score": 4,
     "angle": ""
   },
   {
+    "title_en": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
+    "title_cn": "是“前进一步，还是尴尬地倒退？”",
+    "summary_cn": "本文探讨了苹果在 Mac 系统安全警告机制上面临的困境。作者指出，尽管苹果的初衷是增强安全性，但其频繁推出的权限提醒功能往往弄巧成拙，导致用户体验在“前进一步”与“倒退”之间陷入尴尬的死循环。",
+    "source": "daringfireball.net",
+    "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’",
+    "title_cn": "★ MacOS 27.3 的“系统与应用保护重写”实况指示器",
+    "summary_cn": "本文吐槽了MacOS未来版本中泛滥的实时活动指示功能。当所有系统和应用都被赋予警告标识时，警报将失去原本的意义，导致用户对安全提示产生审美疲劳，最终无法识别真正重要的风险。",
+    "source": "daringfireball.net",
+    "url": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
+    "score": 4,
+    "angle": ""
+  },
+  {
     "title_en": "Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change",
-    "title_cn": "丽莎·杰克逊将掌舵劳伦·鲍威尔·乔布斯的基金会以对抗气候变化",
-    "summary_cn": "苹果已故创始人史蒂夫·乔布斯的遗孀劳伦·鲍威尔·乔布斯计划在未来十年投入超34亿美元对抗气候变化，并已任命前环保局局长丽莎·P·杰克逊于4月起担任Waverley Street基金会首席执行官。",
+    "title_cn": "丽莎·杰克逊将掌舵劳伦·鲍威尔·乔布斯的基金会以应对气候变化",
+    "summary_cn": "苹果公司已故创始人史蒂夫·乔布斯的遗孀、亿万富翁劳伦·鲍威尔·乔布斯计划在未来十年内投入超34亿美元用于应对气候变化。她已任命奥巴马政府时期的环保局前局长丽莎·P·杰克逊将于4月起担任Waverley Street Foundation的首席执行官，领导这一宏大的环保行动。",
     "source": "daringfireball.net",
     "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
-    "title_cn": "本·哈特金的《家/世界》（2026年12月7日）",
-    "summary_cn": "本文介绍了漫画家本·哈特金的图形回忆录《家/世界》，记录了一次现代环球航行。同时，文章探讨了一系列数字时代的多元议题，涵盖版权与人权冲突、AI批判指南、媒体资产盗窃及开源技术演变等深度内容。",
-    "source": "pluralistic.net",
-    "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+    "title_en": "Self-hosting email is easier than ever",
+    "title_cn": "自建电子邮件服务器比以往任何时候都更容易",
+    "summary_cn": "尽管SMTP协议一点也不“简单”，导致过去自建邮件服务器异常繁琐复杂，但作者指出，随着技术发展，如今自己托管电子邮件已经变得比以往任何时候都要轻松。",
+    "source": "idiallo.com",
+    "url": "https://idiallo.com/blog/self-hosting-email-is-easier-than-ever",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "In Defence of Lockfiles",
-    "title_cn": "锁定文件（Lockfile）保卫战",
-    "summary_cn": "本文探讨了在软件开发中提交锁定文件（Lockfile）的重要原因。锁定文件能够确保团队成员及生产环境中使用完全相同的依赖包版本，避免因版本差异导致的“在我机器上运行正常”的经典Bug，是保障项目稳定性的关键实践。",
-    "source": "nesbitt.io",
-    "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html",
+    "title_en": "Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪",
+    "title_cn": "BareNaked Ladies 乐队“圣诞狂欢”伦敦演唱会 ★★★★⯪",
+    "summary_cn": "作者在伦敦意外偶遇曾风靡加拿大的Barenaked Ladies乐队圣诞演唱会门票并前往观看。文章通过回忆个人留学加拿大的青春往事，串联起对这支经典乐队的音乐记忆与现场演出体验，展现了跨越25年的音乐情怀。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "What happened to CompUSA?",
-    "title_cn": "CompUSA 怎么了？",
-    "summary_cn": "本文回顾了曾经风靡一时的美国大型电脑零售商 CompUSA 的沉浮命运。它最终难逃倒闭厄运，虽曾以“僵尸品牌”身份短暂复活，但终究还是消失在历史长河中，成为零售业变迁的一个缩影。",
-    "source": "dfarq.homeip.net",
-    "url": "https://dfarq.homeip.net/what-happened-to-compusa/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-compusa",
+    "title_en": "Inside the Intel 8087 chip: logarithm algorithms",
+    "title_cn": "对数算法",
+    "summary_cn": "本文介绍了英特尔于1980年推出的8087浮点协处理器芯片。作为8086的黄金搭档，它曾将CAD和电子表格等数值应用的运算速度提升了百倍，其内部实现的对数指令是芯片中最复杂、缓慢的部分。",
+    "source": "righto.com",
+    "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "API design note: Avoiding the mutex trap",
-    "title_cn": "避开互斥锁陷阱",
-    "summary_cn": "不要将重要信息透露给无法采取行动的人或模块。通过类比经典的互斥锁（Mutex）场景，文章提醒开发者在设计接口时应避免无效通知，从而降低系统耦合度与复杂度。",
-    "source": "devblogs.microsoft.com/oldnewthing",
-    "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+    "title_en": "Weekly Update 533: The LifeStance Breach",
+    "title_cn": "LifeStance数据泄露事件",
+    "summary_cn": "本期周报简要提及了LifeStance医疗数据泄露事件。作者感叹网络安全领域的数据泄露事件发生得太频繁且严重，短短几天内情况就变得更加疯狂，反映出当前数字隐私保护面临的严峻形势。",
+    "source": "troyhunt.com",
+    "url": "https://www.troyhunt.com/weekly-update-533/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "The Great SiliConspiracy",
+    "title_cn": "伟大的硅阴谋",
+    "summary_cn": "本文作者推广了其付费新闻简报服务，提供了年付70美元和季度付18美元的订阅选项，鼓励感兴趣的读者通过提供的链接进行付费订阅。",
+    "source": "wheresyoured.at",
+    "url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
     "score": 3,
     "angle": ""
   },
   {
-    "title_en": "datasette-llm 0.3a0",
-    "title_cn": "Datasette-llm 0.3a0 版本发布",
-    "summary_cn": "Datasette-llm 0.3a0 版本正式发布。新版本引入了 `manage-llm-models` 权限管理，允许管理员在后台灵活配置和切换默认 AI 模型、设置白黑名单，并支持记录详细的操作审计日志，提升了多模型管理的便捷性与安全性。",
-    "source": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-    "score": 2,
-    "angle": ""
-  },
-  {
-    "title_en": "Goldilocks and Solinas Primes",
-    "title_cn": "金发姑娘素数与索利纳斯素数",
-    "summary_cn": "本文介绍了数学家Mark Hamburg命名的“金发姑娘素数”（Goldilocks prime），其形式源自定义黄金比例的多项式，且被用于加密椭圆曲线Ed448中，兼具数学美感与密码学应用价值。",
-    "source": "johndcook.com",
-    "url": "https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/",
-    "score": 2,
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "NYC’s venture capitalists need to love themselves",
+    "summary_cn": "处理失败",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 0,
     "angle": ""
   }
 ]
