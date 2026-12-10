@@ -1,0 +1,155 @@
+[
+  {
+    "title_en": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
+    "title_cn": "2027年的公共版权领域将是一个巨无霸（2026年12月9日）",
+    "summary_cn": "本文前瞻性地指出2027年将迎来海量作品进入公共版权领域，并随附探讨了物体恒常性、航空安检漏洞、标准化考试弊端、图灵 pardoned、碳纤维小提琴、聊天机器人玩具隐私泄露及企业犯罪隐喻等多元且极具批判性的社会与科技议题。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
+    "score": 8,
+    "angle": "从“迪士尼/经典IP即将版权过期”切入，盘点2027年有哪些我们童年熟悉的作品、角色和科学发明将彻底成为全人类的公共财富，激发网友的期待感和“薅资本主义羊毛”的创作热情。"
+  },
+  {
+    "title_en": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+    "title_cn": "NASA发布南希·格雷斯·罗曼太空望远镜首批照片",
+    "summary_cn": "NASA近日发布了南希·格雷斯·罗曼太空望远镜拍摄的首批七张高清照片。其中最大的照片高达10吉像素，展现了该望远镜极高的巡天效率和分辨率，为未来直接拍摄太阳系外行星奠定了技术基础，堪称天文学界的“视觉宝藏”。",
+    "source": "daringfireball.net",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "title_cn": "在 Datasette 中运行像 Qwen 这样的本地大模型来分析数据并构建自定义应用（圣诞倒计时第9天）",
+    "summary_cn": "本文介绍了 Datasette 的全新插件 datasette-llama-server。它利用 llama.cpp 的子进程在本地运行 Qwen 等大语言模型，让用户可以直接在 Datasette 中实现数据分析与自定义应用开发，兼顾了数据隐私与强大功能。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-llama-server 0.1a0",
+    "title_cn": "datasette-llama-server 0.1a0 版本发布",
+    "summary_cn": "datasette-llama-server 0.1a0正式发布！该工具结合了llama.cpp项目的llama-server二进制文件，能够完美支持从Hugging Face加载任意GGUF模型，并提供与OpenAI兼容的API接口及前端界面。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette 1.0a48",
+    "title_cn": "Datasette 1.0a48 版本发布",
+    "summary_cn": "Datasette 1.0a48 正式发布，带来多项重要功能更新。主要亮点包括全新升级的表格筛选表单，支持外键与常用值的自动补全搜索，并大幅优化了创建受限 API 令牌的用户界面，提升了数据探索与交互体验。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "title_cn": "dbshare.town 通过 AT 协议和 Bluesky 发布 SQLite 数据库",
+    "summary_cn": "dbshare.town 是一个基于 Bluesky 的 AT 协议构建的新平台，由 Alex Garcia 开发。它利用协议底层的 PDS 机制，打破了传统社交媒体的内容限制，实现了将 SQLite 数据库文件直接上传与分享的创新功能。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
+    "title_cn": "“前进两步，尴尬退一步？”",
+    "summary_cn": "本文探讨了苹果在 Mac 系统安全提醒和权限管理上的老问题。作者指出，尽管苹果出于好意试图让 Mac 更安全，但其推出的各种权限警告和提示机制往往设计失衡，常常陷入“前进一步、后退一步”的尴尬境地，给用户带来困扰。",
+    "source": "daringfireball.net",
+    "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Simple Self-Sovereign OpenBadges (V2)",
+    "title_cn": "简单自主的开源徽章 (V2)",
+    "summary_cn": "本文介绍了一种极其简单且100%免费的V2标准开源徽章（OpenBadges）制作与托管方法。无需付费购买第三方服务，普通人也能轻松生成并颁发包含可验证声明的徽章图片与链接。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "VA Linux: The biggest dotcom IPO",
+    "title_cn": "最大的互联网泡沫时代IPO",
+    "summary_cn": "本文简要回顾了互联网泡沫时期的传奇初创公司VA Linux。作为当时Linux浪潮的受益者，它迎合了时代的风口，创造了历史上最轰动的IPO神话之一，见证了早期开源商业化的狂热历史。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/va-linux-the-biggest-dotcom-ipo/?utm_source=rss&utm_medium=rss&utm_campaign=va-linux-the-biggest-dotcom-ipo",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-llama-server-mac 1.1.1a0",
+    "title_cn": "datasette-llama-server-mac 1.1.1a0 版本发布",
+    "summary_cn": "datasette-llama-server-mac 1.1.1a0 是一个专为 macOS打造的轻量级插件，它将 llama.cpp 的最新二进制文件进行了打包。开发者 Simon Willison 开发此工具是为了配合其本地大模型运行演示视频，实现通过简单的 uvx 命令一键调用。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
+    "title_cn": "这就是为什么人们痛恨“大科技”尤其是人工智能",
+    "summary_cn": "费城Market Street大桥的人行通道将面临长达数年的长期关闭，预计持续至2028年。PennDOT表示，这一超长工期与电力相关的持续供应链问题密切相关，再次引发了公众对基础设施延误的无奈与不满。",
+    "source": "daringfireball.net",
+    "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Completing a partial finite projective plane",
+    "title_cn": "补全部分有限射影平面",
+    "summary_cn": "本文介绍了数学界著名的埃尔德什-埃文斯-韦尔什问题。该问题探讨了如果在给定点集和不相交于多点的“直线”构成的部分结构中，是否总是能通过添加点和线来补全为一个完整的有限射影平面。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Permanents and Products",
+    "title_cn": "永式与乘积",
+    "summary_cn": "本文介绍了线性代数中关于“永式”（Permanents）的最新数学进展，重点探讨了奥本海姆不等式（Oppenheim's inequality），即半正定矩阵的哈达玛积的行列式与各自行列式乘积之间的关系。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/09/permanents-and-products/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Determinant, Permanent, Immanant",
+    "title_cn": "行列式、permanent、immanant",
+    "summary_cn": "行列式（Determinant）、Permanent以及Immanant。通过矩阵元素的组合与排列（置换），探讨了这几个数学概念在定义上的联系与区别。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week in Source Control: 9 December 2026",
+    "title_cn": "2026年12月9日",
+    "summary_cn": "本期汇总了版本控制与代码托管平台领域的最新动态，涵盖各类软件发布、安全公告及深度文章。为您提供全球开源生态与代码管理工具在这一周内的技术更新与行业前沿资讯速递。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/09/this-week-in-source-control.html",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "How to install an app on your Commodore 64",
+    "summary_cn": "处理失败",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "NYC’s venture capitalists need to love themselves",
+    "summary_cn": "处理失败",
+    "source": "anildash.com",
+    "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 0,
+    "angle": ""
+  }
+]
