@@ -1,0 +1,155 @@
+[
+  {
+    "title_en": "GPT-6.3 Astra",
+    "title_cn": "GPT-6.3 阿斯特拉",
+    "summary_cn": "OpenAI在2026年的旗舰模型GPT-6.3 Astra表现强劲。官方测试显示其在Terminal-Bench 4.1上的跑分超越Gemini 4 Neon与Claude Fable 5.2，且任务成本仅为后者的十分之一。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "score": 7,
+    "angle": "以“2026年AI大战终局之战”或“打工人/开发者如何用上白菜价的顶级AI”切入，对比它与Claude的性价比，制造“AI成本崩盘”的话题感。"
+  },
+  {
+    "title_en": "re: Infecting",
+    "title_cn": "污染]",
+    "summary_cn": "他在向AI咨询琐碎、日常的小问题时，会刻意避开自己的“主力”AI（如Claude），以免这些无聊的信息被AI记住并“污染”了其核心记忆。]",
+    "source": "blog.jim-nielsen.com",
+    "url": "https://blog.jim-nielsen.com/2026/re-infecting/",
+    "score": 5,
+    "angle": "从网民对AI的日常依赖切入，分享如何像极客一样通过“分流使用”来保持主力AI的聪明与高效，引发职场人和AI重度用户的共鸣与讨论。]"
+  },
+  {
+    "title_en": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+    "title_cn": "为 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（圣诞倒计时第11天）",
+    "summary_cn": "本文介绍了如何通过 datasette-graphql 插件为 Datasette 添加 GraphQL 支持，允许用户直接对 SQLite 数据库运行 GraphQL 查询，并结合 Datasette Agent 实现更智能的查询组装。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Unpatched critical vulnerabilities in orjson",
+    "title_cn": "orjson 中存在未修复的严重漏洞",
+    "summary_cn": "知名安全机构 Trail of Bits 在 Python 高性能 JSON 解析库 orjson 中发现了严重漏洞，但维护者未能及时发布修复版本。若您的项目正使用该库处理不可信来源的 JSON 数据，建议立即采取措施，彻底移除或更换其他解析库以策安全。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+    "title_cn": "为现代 VNA 用户界面刷入 NanoVNA DipStick 固件",
+    "summary_cn": "作者在2024年购买了一款NanoVNA-H4用于射频天线和电缆测试，但由于原版用户界面设计复古且操作门槛高，使用频率较低。本文记录了为其刷入DipStick固件以获得更现代的UI界面的过程。",
+    "source": "jeffgeerling.com",
+    "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+    "title_cn": "Dragon Labs CR-8 八通道软件无线电（SDR）非常适合射频实验",
+    "summary_cn": "本文介绍了Dragon Labs推出的CR-8八通道接收型软件无线电（SDR）。该设备支持相干相位对齐接收，非常适合用于射频测向、分集接收以及各种有趣的射频极客实验。",
+    "source": "jeffgeerling.com",
+    "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+    "title_cn": "受制裁的加密货币交易所 Cryptomus 改头换面，采用僵尸网络模式",
+    "summary_cn": "遭英国制裁的加密货币洗钱平台 Cryptomus 近期频繁更名复活，正转型为“Enigmoss”。该平台引入了类似僵尸网络的分布式基础设施，以便在域名被查封或再次遭制裁时，能迅速更换前端品牌卷土重来，对抗监管。",
+    "source": "krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Loud",
+    "title_cn": "喧嚣",
+    "summary_cn": "本文揭示了当前AI领域的营销乱象。那些声音最大、极端炒作AI的项目，往往在各大社交平台上制造焦虑，宣称“不买产品就会被淘汰”。然而，真正成功的AI项目需要的不仅是营销噪音，还有踏实的构建过程。",
+    "source": "idiallo.com",
+    "url": "https://idiallo.com/blog/loud",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Simple Self-Sovereign OpenBadges (V3)",
+    "title_cn": "简单自主的开放徽章 (V3)",
+    "summary_cn": "本文介绍了如何以最少外部依赖生成带有密码学签名的OpenBadges V3文档。作者详细探讨了签名与公钥编码等技术细节，尽管当前生成的徽章尚无法导入Credly等主流数字钱包，但为去中心化数字凭证提供了轻量级的实现思路。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Premium: Did SoftBank Work With Alice Huang?",
+    "title_cn": "软银曾与爱丽丝·黄合作过吗？",
+    "summary_cn": "本文是一篇付费深度调查报道，作者历经重重困难，翻阅大量国内外公开档案与记录，试图揭开一个其职业生涯中遇到过最离奇、最神秘的商业故事的真相。",
+    "source": "wheresyoured.at",
+    "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week on The Analog Antiquarian",
+    "title_cn": "第8作品《维洛那二绅士》",
+    "summary_cn": "本期《模拟古董商周报》迎来了第八号作品——经典戏剧《维洛那二绅士》的复古探索。文章带领读者穿越回过去，感受传统文学与早期模拟媒介交织的独特魅力，领略经典作品在模拟时代下的全新演绎与收藏价值。",
+    "source": "filfre.net",
+    "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+    "title_cn": "Apple IIgs、SNES等设备背后的芯片",
+    "summary_cn": "本文介绍了80年代的传奇16位芯片——西部设计中心（WDC）的65c816 CPU。虽然它在当时既不是性能最强也不是价格最便宜的选择，但它作为承上启下的过渡型处理器，曾被广泛应用於Apple IIgs和SNES（超级任天堂）等经典设备中。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Maar waarom toch niet onze cloud?",
+    "title_cn": "为什么我们还是不用自己的云？",
+    "summary_cn": "本文介绍了作者在荷兰云与互联网行业协会（Dutch Cloud Community）的演讲。欧洲本土云服务商虽然在艰难求生并有所增长，但面对亚马逊AWS等美国巨头，体量仍悬殊约百倍。欧洲云产业如何在巨头夹缝中生存引发深思。",
+    "source": "berthub.eu",
+    "url": "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "‘Rebuild What, Exactly?’",
+    "title_cn": "《到底在重建个什么？》",
+    "summary_cn": "本文探讨了科技行业中“重构iOS”等宏大口号的实际可行性。作者通过引用业内人士的观点指出，对于真正从事相关开发的从业者来说，这种缺乏落地性的底层架构重组指令往往流于形式，缺乏实际操作价值。",
+    "source": "daringfireball.net",
+    "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+    "title_cn": "日程已公布",
+    "summary_cn": "FOSDEM 2027大会的软件包管理分会场日程现已正式公布。本次活动将聚焦软件包管理领域，带来为期一个下午的深度技术演讲，探讨开源软件分发与管理的最新进展。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-graphql 3.2a0",
+    "title_cn": "datasette-graphql 3.2a0 版本发布",
+    "summary_cn": "datasette-graphql 3.2a0 版本现已发布。该版本主要亮点是实现了与 Datasette Agent 的可选集成，安装后可为 Agent 提供编写和测试 GraphQL 查询的强大工具支持。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "title_cn": "Whoops We All Relied on Microsoft and Got Burned Again",
+    "summary_cn": "处理失败",
+    "source": "matduggan.com",
+    "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+    "score": 0,
+    "angle": ""
+  }
+]
