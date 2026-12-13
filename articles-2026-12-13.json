@@ -1,0 +1,110 @@
+[
+  {
+    "title_en": "Copilot Money",
+    "title_cn": "Copilot Money 智能记账理财软件",
+    "summary_cn": "Copilot Money是一款全平台个人财务管理应用，近期在iPhone上推出了全新的AI“金钱助手”。它能主动整理账目、监测消费变化并提供理财建议，甚至能回答关于退休规划等宏观财务问题，同时严格保护用户隐私。",
+    "source": "daringfireball.net",
+    "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
+    "score": 8,
+    "angle": "标题用“打工人存钱/攒钱救星”切入，主打“把财务交给AI管”，制造“躺平式理财”的反差感和懒人福利痛点，吸引对记账苦难、月光族或想做理财规划但嫌麻烦的年轻群体。"
+  },
+  {
+    "title_en": "Original 2007 iPhone OS 1.0, Emulated on the Web",
+    "title_cn": "原始的2007年初代 iPhone OS 1.0，在网页上模拟运行",
+    "summary_cn": "怀旧感拉满！2007年发布的初代 iPhone OS 1.0 现已支持在网页端完美模拟运行。这个功能就像一台时光机，带领用户穿越回史蒂夫·乔布斯首次发布初代 iPhone 的历史性时刻，重温智能手机时代的起点。",
+    "source": "daringfireball.net",
+    "url": "https://2007.mobile/",
+    "score": 8,
+    "angle": "唤醒千禧年情怀！手把手教你在电脑/手机上免费玩2007年的初代iPhone，感受乔布斯时代的美学震撼，果粉必备的赛博考古指南！"
+  },
+  {
+    "title_en": "Software bugs are socially constructed",
+    "title_cn": "软件Bug是社会构建的",
+    "summary_cn": "本文探讨了软件Bug的本质，指出它不像运行速度和内存占用那样是客观存在的物理事实，而是取决于程序与人类预期之间关系的社会构建产物，反映了人类判断在定义软件缺陷中的核心作用。",
+    "source": "seangoedecke.com",
+    "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+    "score": 7,
+    "angle": "为什么代码跑得通，用户却说有Bug？引发关于“Bug到底是谁的错”的共鸣与讨论。"
+  },
+  {
+    "title_en": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+    "title_cn": "达斯·维达MBA让视窗纸牌游戏走向腐化（2026年12月12日）",
+    "summary_cn": "本文批判了现代商业管理模式对经典数字产品的侵蚀，并汇集了多项科技与社会趣闻，包括CNET推送广告、惠普将猫毛视为保单失效的生物危害等现象，揭示了当下互联网服务质量下滑与资本逐利的现状。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/12/vaderism/",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
+    "title_cn": "SoundSource 6.3 与全新的 MacOS 27.3 应用权限警告",
+    "summary_cn": "苹果公司在MacOS中收紧安全权限，导致知名音频软件SoundSource等合法应用面临权限警告的困境。开发者Rogue Amoeba指出，苹果在加强防护的同时，未能为合法应用提供替代实现途径，影响了用户体验。",
+    "source": "daringfireball.net",
+    "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+    "title_cn": "《ZX-81的81个笑话》作者：Rob Manuel ★★★★★",
+    "summary_cn": "本文评价了Rob Manuel所著的《ZX-81的81个笑话》一书。作者巧妙地将早期计算机的硬件限制与充满恶俗趣味的笑话相结合，创造出一种独特的极简幽默风格，堪称当代数字时代的先锋艺术。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "ERH and abc",
+    "title_cn": "ERH 与 abc 猜想",
+    "summary_cn": "OpenAI 宣称发表了证明广义黎曼猜想（ERH）和 abc 猜想的论文。如果该研究属实，意味着人类在数学顶峰的攻坚战中又向上迈出了关键一步，数学界的几大未解之谜或将迎来重大突破。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Reading List 12/12/26",
+    "title_cn": "阅读清单 12/12/26",
+    "summary_cn": "本期阅读清单探讨了房地产领域的单楼梯反对意见、老旧房屋的高昂维护成本，以及中美在计算能力（算力）方面的竞争差距。同时，还关注了蓝色起源（Blue Origin）的最新融资动态及其他前沿科技与社会议题。",
+    "source": "construction-physics.com",
+    "url": "https://www.construction-physics.com/p/reading-list-121226",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Rebuilding Dallas DS1287 and similar RTC modules",
+    "title_cn": "重建达拉斯 DS1287 及类似的 RTC 模块",
+    "summary_cn": "本文探讨了达拉斯 DS1287 及其兼容型号（如 Benchmarq BQ3287）等经典实时时钟模块的修复与重建。这类集成RTC、CMOS和电池的单体模块随时间失效后，作者分享了对其进行翻新和延续使用寿命的方法。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "title_cn": "为 Datasette 启用“使用 Bluesky 登录”功能，及 Datasette 权限系统介绍（圣诞倒计时第 12 天）",
+    "summary_cn": "本文介绍了一个全新的 Datasette 插件，支持用户使用新兴的 AT 协议（如 Bluesky 账号）安全登录 Datasette 实例，并同步讲解了相关权限管理机制，为开发者提供了便捷的身份认证新选择。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-auth-atproto 0.1",
+    "title_cn": "datasette-auth-atproto 0.1 版本发布",
+    "summary_cn": "datasette-auth-atproto 0.1 正式发布。这是一个全新的 Datasette 认证插件，允许用户使用 Bluesky 账号或其他兼容的 AT Protocol 标识登录任意 Datasette 实例，带来类似 OpenAI 的便捷登录体验。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week in Package Management: 12 December 2026",
+    "title_cn": "2026年12月12日",
+    "summary_cn": "本期包管理周报汇集了全球包管理领域的最新动态，主要包含各类软件版本的更新发布、安全漏洞预警（advisories），以及相关的技术深度文章，为开发者和系统管理员提供及时全面的行业资讯。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+    "score": 2,
+    "angle": ""
+  }
+]
