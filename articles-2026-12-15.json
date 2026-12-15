@@ -1,0 +1,155 @@
+[
+  {
+    "title_en": "How Can I Prove This Wasn’t Written by an LLM?",
+    "title_cn": "我怎么证明这不是AI（大语言模型）写的？",
+    "summary_cn": "当人人都在怀疑内容由大模型生成时，人类创作者该如何自证清白？",
+    "source": "matduggan.com",
+    "url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
+    "score": 8,
+    "angle": "结合AI时代痛点，主打“人类防伪指南”或“如何向老板/老师证明文章是自己亲手写的”，引发打工人、学生党强烈共鸣与讨论。"
+  },
+  {
+    "title_en": "By the Way, Those Siri AI By-the-Way’s Suck",
+    "title_cn": "话说回来，Siri AI 的那些“顺便说一下”真是太烂了",
+    "summary_cn": "作者分享了自6月WWDC以来每日使用Siri AI的体验。他虽然对Siri处理简单查询和事实检索的整体效果感到满意，但对其在大约一半回复中都要强行加上“顺便说一下”的样板式免责声明感到极度厌烦。",
+    "source": "daringfireball.net",
+    "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
+    "score": 7,
+    "angle": "吐槽苹果AI的无效废话！你用Siri时也被这句口头禅逼疯过吗？"
+  },
+  {
+    "title_en": "Quoting Sarah Drasner",
+    "title_cn": "引用莎拉·德拉斯纳（关于WebAssembly的观点）",
+    "summary_cn": "随着人工智能的兴起，WebAssembly（WASM）正迎来全新机遇。AI消除了工具链和绑定摩擦，创造了对快速、便携沙箱的巨大需求。如今，即使不是大厂团队，在构建插件系统、边缘计算或AI代理代码沙箱时，也完全值得重新评估WASM的价值。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "title_cn": "使用“提取列”功能重构Datasette中的表格（Datasette圣诞日历第14天）",
+    "summary_cn": "本文介绍了Datasette即将推出的一项强大表格重构新功能——“提取列”。该功能通过直观的UI界面，允许用户将非规范化表格中的一或多列轻松提取出去，自动构建独立的外键关联表，极大地简化了数据库的数据整理与规范化流程。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
+    "title_cn": "父女播客，2026年版（2026年12月14日）",
+    "summary_cn": "本文是一份赛博时代的杂锦链接汇总，涵盖了父女播客的成长时间线记录、女王SMS圣诞演讲、好莱坞海盗、比尔·盖茨与DRM的较量、关塔那摩儿童回忆录以及科技巨头动态等多元而有趣的数字碎片。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/14/filial-piety-2/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
+    "title_cn": "《克里姆林宫的巫师》作者：朱利亚诺·达·恩波利 ★★★☆☆",
+    "summary_cn": "本书通过一个虚构大臣的视角切入俄罗斯近代史。虽然故事引人入胜，且试图从内部逻辑解释俄罗斯的内外政策，但整体表现高开低走，未能完全兑现开篇的惊艳潜力，获得三星评价。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "How Jeff Bruette trolled his boss, Jack Tramiel",
+    "title_cn": "杰夫·布鲁特是如何戏弄他的老板杰克·特拉米尔的",
+    "summary_cn": "本文简要介绍了前Commodore程序员杰夫·布鲁特（Jeff Bruette）的职业生涯，重点提及了他不仅参与了安迪·沃霍尔相关项目的访谈，还回忆了他在Commodore 8位机时代的编程经历以及与公司老板杰克·特拉米尔（Jack Tramiel）的趣事。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/how-jeff-bruette-trolled-his-boss-jack-tramiel/?utm_source=rss&utm_medium=rss&utm_campaign=how-jeff-bruette-trolled-his-boss-jack-tramiel",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "What We Learned at the Lean Educator Conference",
+    "title_cn": "我们从精益教育者会议上学到了什么",
+    "summary_cn": "上个月，来自美、英、墨三国的93位教育工作者齐聚一堂，探讨了人工智能对创业教育的冲击及应对之策。此前作者曾撰文分享AI差点颠覆其“精益发射台”课程的经历，引发了教育界对AI浪潮的深刻反思。",
+    "source": "steveblank.com",
+    "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "sqlite-utils 4.4",
+    "title_cn": "sqlite-utils 4.4 版本发布",
+    "summary_cn": "sqlite-utils 4.4 正式发布！本次更新为 `table.transform()` 和 `table.extract()` 方法新增了 `before_swap=` 回调函数，允许开发者在复制数据后、替换原表前对新表进行检查或修改，提升了数据库操作的灵活性与安全性。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "New discrete logarithm algorithm",
+    "title_cn": "全新离散对数算法",
+    "summary_cn": "本文介绍了一种解决离散对数问题的新算法。该算法能在软多项式时间内，解决特征为2的幂的有限域乘法群中的离散对数问题。不过，作者指出该研究目前处于理论阶段，对现有密码学体系不构成任何实质性威胁。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Asymptotic of Asymptotic Coefficients",
+    "title_cn": "渐近系数的渐近性",
+    "summary_cn": "本文记录了作者在修复公式排版时的一个数学发现。他注意到某些渐近展开式中分母数字构成的数列，虽然能用伯努利数和2的幂来表示，但作者进一步探索了这些复杂分母在极限情况下的渐近行为，展现了数学探索的妙趣。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+    "title_cn": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+    "summary_cn": "处理失败",
+    "source": "jeffgeerling.com",
+    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
+    "title_cn": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
+    "title_cn": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch",
+    "title_cn": "Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "TinyHand",
+    "title_cn": "TinyHand",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://tinyhand.app/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "The Internet Archive: ‘Preserving 30 Years of Salon Journalism’",
+    "title_cn": "The Internet Archive: ‘Preserving 30 Years of Salon Journalism’",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
+    "score": 0,
+    "angle": ""
+  }
+]
