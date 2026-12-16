@@ -1,181 +1,145 @@
 [
   {
-    "title_en": "Ask HN: How do I stop getting dumber",
-    "title_cn": "我该如何停止变笨？",
-    "summary_cn": "保持对新事物的学习与探索精神，这是对抗认知衰退、维持创造力和大脑活力的关键所在。",
-    "source": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "title_en": "Anthropic has a new remote browser in Claude",
+    "title_cn": "Anthropic的Claude现在拥有了一个全新的远程浏览器",
+    "summary_cn": "Anthropic推出的Claude现可操控远程浏览器并使用凭证登录。这一功能标志着AI智能体浏览正式与网站的反爬虫机制及基于IP的安全系统展开碰撞，引发对网络安全与AI边界的新思考。",
+    "source": "martinalderson.com",
+    "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
     "score": 8,
-    "angle": "为什么你觉得越来越笨了？Hacker News高赞讨论：每天坚持做这件事，找回深度思考的能力！"
+    "angle": "职场打工人/效率控视角。聚焦“Claude替你去打工/抢票/查资料”，把复杂的AI技术概念转化为“如何用AI自动帮你处理网页繁琐任务”，制造偷懒神器与未来科技感的话题。"
   },
   {
     "title_en": "AI Attack Tools are Making Margin Calls on Tech Debt",
-    "title_cn": "AI攻击工具正在对技术债务进行追加保证金通知",
-    "summary_cn": "近期，易用的AI网络攻击平台泛滥，导致美国政府和企业遭遇大量数据泄露与技术故障。安全专家警告称，这些工具通过加速入侵并快速定位企业隐藏的安全漏洞，使网络罪犯频频得手，付出了“技术债务”的沉重代价。",
+    "title_cn": "AI攻击工具正在向技术债务发出追加保证金通知",
+    "summary_cn": "近期，易用的AI网络攻击平台泛滥，导致美国企业和政府频发数据泄露与技术故障。安全专家指出，网络罪犯借助这些工具加速入侵，并非利用全新的“零日”漏洞，而是快速精准地锁定了企业深埋的信息安全隐患。",
     "source": "krebsonsecurity.com",
     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "score": 8,
-    "angle": "“公司以前偷的懒，现在被AI黑客一锅端了！你的公司正在为历史代码买单吗？”结合近期频发的攻击事件，制造职场危机感和猎奇心。"
+    "score": 7,
+    "angle": "从“技术债”和打工人日常摸鱼/写烂代码的角度切入，用“出来混迟早要还的，AI正逼着公司为当年的偷懒买单”这种扎心又接地气的网感，引发职场人和技术人员的共鸣与讨论。"
   },
   {
-    "title_en": "SkyVault Doesn't Want You Reading This Article",
-    "title_cn": "SkyVault 不想让你读这篇文章",
-    "summary_cn": "本文作者透露，一家名为 SkyVault AI 的公司正试图通过法律手段阻止他发表这篇文章。作者在文中呼吁读者订阅其付费新闻通讯，以获取更多内幕爆料。",
-    "source": "wheresyoured.at",
-    "url": "https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/",
-    "score": 8,
-    "angle": "以“大厂/AI公司连发法律函警告，我扒出了哪些内幕？”为切入点，利用悬疑和吃瓜属性吸引好奇心，结合职场与科技安全感引发共鸣。"
-  },
-  {
-    "title_en": "Introducing Pwned Rewind: Your Data Breach History in Review",
-    "title_cn": "回顾你的数据泄露历史",
-    "summary_cn": "本文介绍了全新推出的“Pwned Rewind”功能。作者由Spotify和多邻国的年度数据总结引发灵感，指出在数据泄露频发的当下，用户同样需要一份个人信息泄露安全历史的“年度账单”。",
-    "source": "troyhunt.com",
-    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-    "score": 8,
-    "angle": "效仿Spotify年度报告的仪式感，推出“个人网络安全年报/数据泄露账单”，测一测你在黑客眼里是不是“裸奔”状态，引发对隐私安全的焦虑与自查。"
-  },
-  {
-    "title_en": "Xerox sues Apple for $150 million, December 1989",
-    "title_cn": "施乐起诉苹果索赔1.5亿美元（1989年12月）",
-    "summary_cn": "本文回顾了硅谷科技巨头间的经典恩怨。正如比尔·盖茨曾调侃的那样，苹果偷了施乐的图形用户界面技术（GUI），而微软又从苹果那里“偷”走了它。1989年，施乐正式起诉苹果索赔1.5亿美元，揭示了早期个人电脑发展史上的抄袭与创新之争。",
-    "source": "dfarq.homeip.net",
-    "url": "https://dfarq.homeip.net/xerox-sues-apple-for-150-million-december-1989/?utm_source=rss&utm_medium=rss&utm_campaign=xerox-sues-apple-for-150-million-december-1989",
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "纽约的风险投资人需要自信起来",
+    "summary_cn": "许多优秀的纽约投资人过度贬低自己，盲目迎合那些厌恶纽约和东海岸生态的硅谷大亨。作者呼吁纽约VC应当建立自信，停止阿谀奉承，维护自身独特的科技社群价值。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
     "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "title_cn": "使用 Fly Sprites 作为 Datasette Agent 的沙盒代码执行环境（圣诞日历第15天）",
+    "summary_cn": "本文介绍了如何利用 Fly.io 最新发布的 Sprites 2.0 沙盒执行环境，为 Datasette Agent 提供安全的代码运行容器。这一技术探索旨在解决 AI 智能体执行生成代码时的安全性与隔离问题。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "score": 4,
     "angle": ""
   },
   {
     "title_en": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
     "title_cn": "macOS 27 在树莓派 5 上运行（裸机 XNU）",
-    "summary_cn": "近期有开发者成功让 macOS 在树莓派 5 上实现裸机运行（基于 XNU 内核），摆脱了以往低效的模拟器方式。这一极客向的技术突破引发了广泛关注，展示了 ARM 硬件与苹果操作系统的底层兼容可能。",
+    "summary_cn": "近期开源社区涌现出将苹果 macOS 系统运行在树莓派 5 硬件上的全新项目。不同于以往性能低下的模拟器方案，这些项目探索了在非官方支持的硬件上直接运行 XNU 内核的极客技术，引发了技术爱好者的广泛关注与讨论。",
     "source": "jeffgeerling.com",
     "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "Apple Begins Mac Mini Final Assembly in Houston",
-    "title_cn": "苹果开始在休斯顿进行Mac mini的最终组装",
-    "summary_cn": "苹果硬件工程高级副总裁John Ternus宣布，Mac mini已正式在美国休斯顿开始最终组装。这一举措标志着苹果进一步将部分核心产品的组装线本土化，引发了业界和消费者对苹果供应链调整的广泛关注。",
+    "title_en": "Apple + Micron, Sitting in a Tree",
+    "title_cn": "苹果与美光，情投意合",
+    "summary_cn": "美光科技与苹果宣布达成重大战略合作，双方将合作开发集成于苹果自研5G基带芯片中的内存解决方案。该合作包含约85亿美元的直接财务承诺，用于采购美光弗吉尼亚州工厂的内存产品，进一步深化了两者的长期合作伙伴关系。",
     "source": "daringfireball.net",
-    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-    "score": 4,
-    "angle": ""
-  },
-  {
-    "title_en": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
-    "title_cn": "电视广告",
-    "summary_cn": "苹果在新品发布前夕大规模投放iPhone Duo广告，其宣传力度远超发布一年之久的iPhone Air。这种反差表明苹果已为新机上市做好了充足的产能准备，市场推广全面铺开。",
-    "source": "daringfireball.net",
-    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
     "score": 4,
     "angle": ""
   },
   {
     "title_en": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
     "title_cn": "如何在不扫兴的情况下拯救世界（2026年12月15日）",
-    "summary_cn": "本文探讨了如何在不扫兴的前提下改变世界，并汇集了科技、政治与文化领域的多元趣闻。内容涵盖网络版权争议、政坛动态、特朗普生存计划以及加州发射自主卫星等前沿资讯，兼具思想性与实用看点。",
+    "summary_cn": "本文探讨了如何在不扫兴的前提下改变世界，并汇集了近期互联网上的多元趣闻与严肃议题，涵盖版权欺诈、政治动态、科技前沿（如加州将发射自主卫星）以及极客文化等内容，兼具思考性与资讯价值。",
     "source": "pluralistic.net",
     "url": "https://pluralistic.net/2026/12/15/hoa/",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "Gadget Review: Thermal Master's THOR ★★★★☆",
-    "title_cn": "Thermal Master 的 THOR 热成像仪 ★★★★☆",
-    "summary_cn": "本文评测了 Thermal Master 推出的新款大尺寸热成像仪 THOR。作者不仅展示了其夸张的体型与专属的重载收纳盒，还为读者提供了专属的亚马逊九折优惠码，整体评价达到四星半。",
+    "title_en": "Variable Tab Widths in Pure CSS",
+    "title_cn": "纯 CSS 实现可变制表符宽度（Tab 宽度）",
+    "summary_cn": "本文介绍了如何使用 CSS 的 `tab-size` 属性来自由控制代码中 Tab 键的显示宽度。程序员可以根据心情、屏幕尺寸或代码规范随时调整 Tab 的大小，告别手动按空格对齐的烦恼，实现个性化的代码排版。",
     "source": "shkspr.mobi",
-    "url": "https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/",
+    "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "New discrete logarithm algorithm for elliptic curves",
-    "title_cn": "椭圆曲线的新离散对数算法",
-    "summary_cn": "研究人员继有限域离散对数算法取得突破后，又提出了一种针对椭圆曲线的新离散对数算法。该算法可能对现有的密码学体系及网络安全产生深远影响，引发了科技界对底层加密安全性的广泛关注与讨论。",
-    "source": "johndcook.com",
-    "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
+    "title_en": "What happened to 3dfx",
+    "title_cn": "3dfx怎么了 / 3dfx的结局是什么",
+    "summary_cn": "曾在显卡界叱咤风云的3dfx于2002年10月15日正式宣告破产。然而这只是法律意义上的终结，实际上早在两年前的2000年12月15日，它就已经将核心知识产权出售给老对手英伟达（Nvidia），彻底失去了生存能力。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss&utm_medium=rss&utm_campaign=why-3dfx-failed-in-the-year-2000",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "Major Generalization of Fermat’s Theorem",
-    "title_cn": "费马大定理的重要推广",
-    "summary_cn": "OpenAI于昨日发表论文，证明了比尔猜想（Beal's conjecture）。该研究指出，若正整数$x, y, z$满足$x^i + y^j = z^k$（其中指数均大于等于3），则它们必有共同的素因子。费马大定理即为该定理指数相等的特例。",
-    "source": "johndcook.com",
-    "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+    "title_en": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
+    "title_cn": "卷起袖子干活，趁我们还没被彻底黑透",
+    "summary_cn": "本文指出荷兰近期频繁发生网络瘫痪事件，DigiD和多个部委邮箱接连瘫痪却未引起足够重视。作者警告称，在强大AI黑客的攻击下，所有老旧软件都亟需扫描、升级或关闭，呼吁全社会高度重视网络安全防线。",
+    "source": "berthub.eu",
+    "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
     "score": 4,
     "angle": ""
   },
   {
-    "title_en": "datasette-agent-sandbox-sprites 0.1a0",
-    "title_cn": "datasette-agent-sandbox-sprites 0.1a0 版本发布",
-    "summary_cn": "Datasette Agent 推出了全新插件 datasette-agent-sandbox-sprites 0.1a0。该插件借助 Fly 的 Sprites 2.0 技术，让你的智能体（Agent）会话能够在安全的沙盒环境中执行代码。",
+    "title_en": "datasette 1.0a49",
+    "title_cn": "datasette 1.0a49 版本发布",
+    "summary_cn": "Datasette 1.0a49 版本正式发布。此次更新带来了重磅功能——列提取（column extraction），允许用户将表中的列拆分并提取到通过外键关联的新表中，同时新增了全新的 API 浏览器，大幅提升数据管理与操作效率。",
     "source": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
     "score": 3,
     "angle": ""
   },
   {
     "title_en": "datasette-agent-sandbox 0.1a0",
     "title_cn": "datasette-agent-sandbox 0.1a0 版本发布",
-    "summary_cn": "知名开发者 Simon Willison 发布了 datasette-agent-sandbox 0.1a0 版本。这是一个底层抽象工具，目前主要用于支持 datasette-agent-sandbox-sprites 项目，专注于 AI 代理与沙盒技术的探索与应用。",
+    "summary_cn": "知名开发者 Simon Willison 发布了 datasette-agent-sandbox 0.1a0 版本。这是一个底层抽象工具，目前主要用于支持 datasette-agent-sandbox-sprites 项目，专注于 AI 代理与沙盒技术的结合应用。",
     "source": "simonwillison.net",
     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
     "score": 3,
     "angle": ""
   },
   {
-    "title_en": "Discrete logarithm for fields with odd characteristic",
-    "title_cn": "奇特征域的离散对数",
-    "summary_cn": "本文介绍了密码学领域的最新重大突破。继前一天发布针对特征2的有限域离散对数新算法后，紧接着又有一篇新论文提出了针对质数p的有限域（即奇特征域）离散对数求解新算法，引发了学术界的广泛关注。",
+    "title_en": "New discrete logarithm algorithm for elliptic curves",
+    "title_cn": "椭圆曲线离散对数算法的新突破",
+    "summary_cn": "本文报道了密码学领域的最新进展。继有限域离散对数算法连爆大新闻后，研究人员又推出了针对椭圆曲线离散对数算法的新方法。这一密码学基础理论的潜在突破，可能对现代网络安全及加密技术产生深远影响。",
     "source": "johndcook.com",
-    "url": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
-    "score": 3,
-    "angle": ""
-  },
-  {
-    "title_en": "New sphere packing result",
-    "title_cn": "新的球体堆砌研究成果",
-    "summary_cn": "数学家凯文·李（Kevin Li）在最新论文中证明了四维空间中最佳的网格球体堆砌实际上是全局最优的。长期以来，除特定维度外，不规则堆砌是否能优于网格堆砌一直是数学界的未解之谜，该成果为高维空间球体堆砌问题取得了重要进展。",
-    "source": "johndcook.com",
-    "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+    "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
     "score": 3,
     "angle": ""
   },
   {
     "title_en": "datasette-secrets 0.3a1",
     "title_cn": "datasette-secrets 0.3a1 版本发布",
-    "summary_cn": "datasette-secrets 是一个用于 Datasette 的插件，允许用户直接在 Datasette 实例中管理 API 密钥等敏感信息，并将其以加密形式安全存储在内部数据库中。0.3a1 版本修复了一个小错误并升级了用户界面。",
+    "summary_cn": "datasette-secrets 0.3a1 是一个用于 Datasette 的插件，允许用户直接在实例中管理 API 密钥等敏感信息，并将它们以加密形式存储在内部数据库中。新版本修复了一个小错误并升级了用户界面。",
     "source": "simonwillison.net",
     "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
     "score": 2,
     "angle": ""
   },
   {
-    "title_en": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-    "title_cn": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "title_en": "This Week in Source Control: 16 December 2026",
+    "title_cn": "2026年12月16日",
+    "summary_cn": "本文汇总了本周版本控制与代码托管平台领域的最新动态，涵盖各类软件版本发布、安全公告及深度文章，为开发者提供全面、及时的行业技术资讯与工具更新概览。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-agent-sandbox-sprites 0.1a0",
+    "title_cn": "datasette-agent-sandbox-sprites 0.1a0",
     "summary_cn": "处理失败",
     "source": "simonwillison.net",
-    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-    "score": 0,
-    "angle": ""
-  },
-  {
-    "title_en": "re: Motivated Explanations",
-    "title_cn": "re: Motivated Explanations",
-    "summary_cn": "处理失败",
-    "source": "blog.jim-nielsen.com",
-    "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
-    "score": 0,
-    "angle": ""
-  },
-  {
-    "title_en": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
-    "title_cn": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
-    "summary_cn": "处理失败",
-    "source": "troyhunt.com",
-    "url": "https://www.troyhunt.com/weekly-update-534/",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
     "score": 0,
     "angle": ""
   },
@@ -185,15 +149,6 @@
     "summary_cn": "处理失败",
     "source": "anildash.com",
     "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
-    "score": 0,
-    "angle": ""
-  },
-  {
-    "title_en": "NYC’s venture capitalists need to love themselves",
-    "title_cn": "NYC’s venture capitalists need to love themselves",
-    "summary_cn": "处理失败",
-    "source": "anildash.com",
-    "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
     "score": 0,
     "angle": ""
   }
