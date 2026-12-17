@@ -1,0 +1,92 @@
+[
+  {
+    "title_en": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+    "title_cn": "艾莉森·约翰逊谈体验ChatGPT的“Skydive”",
+    "summary_cn": "本文节选自The Verge记者艾莉森·约翰逊对ChatGPT新功能“Skydive”的使用体验。她指出该功能介于聊天机器人与纯语音指令之间，能处理不完整信息、理解潜台词并在受阻时寻找替代方案，展现出独特的智能化交互魅力。",
+    "source": "daringfireball.net",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "xkcd 3338: Internet Friends",
+    "title_cn": "网络朋友",
+    "summary_cn": "本文介绍了最新一期的 xkcd 漫画《网络朋友》。这篇篇幅较长的漫画非常精彩，内容融合了互联网历史与人工智能（AI）等标签，引发人们对网络时代人际关系与技术发展的深刻思考，值得花时间细细品味。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette Enrichments (Datasette Advent Day 16)",
+    "title_cn": "Datasette 增强功能 (Datasette 圣诞日历第16天)",
+    "summary_cn": "本文介绍了 Datasette Enrichments 的新功能，它允许对数据库表进行逐行转换，如地理编码或正则提取。最新版本更支持了 Datasette Agent，能让 AI 智能体自动为你建议并配置数据增强任务。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Pluralistic: More of something worse (16 Dec 2026)",
+    "title_cn": "更多更糟糕的东西（2026年12月16日）",
+    "summary_cn": "本文探讨了市场垄断与自动化如何共同导致数字服务质量的恶化（即“互联网垃圾化”现象）。同时分享了关于科幻文学、社会事件、版权黑幕及美国消费降级等多元话题的精选链接与作者近期动态。",
+    "source": "pluralistic.net",
+    "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Theatre Review: Choir of Man ★★☆☆☆",
+    "title_cn": "《男声合唱团》★★☆☆☆",
+    "summary_cn": "这篇评论对舞台剧《男声合唱团》给出两星差评。文章指出该剧内容极度沉闷，全靠向观众席抛洒薯片和赠送免费啤酒来勉强维持热度和讨好观众，是一场充满刻意狂欢的无趣演出。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Superintelligence Is Not a Useful Concept",
+    "title_cn": "超级智能并不是一个有用的概念",
+    "summary_cn": "本文指出，我们在思考强大的人工智能时，需要一种更好的本体论框架。“超级智能”这一传统概念并不实用，无法准确帮助我们理解和应对未来AI的真正挑战与本质。",
+    "source": "borretti.me",
+    "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-enrichments 0.7a0",
+    "title_cn": "datasette-enrichments 0.7a0 版本发布",
+    "summary_cn": "Datasette Enrichments 0.7a0 版本正式发布！这是一个用于 Datasette 表数据增强的强大平台，支持对表格中的每一行或筛选后的数据批量执行地理编码等操作。新版本升级适配了 Datasette 的全新设计，将交互界面优化为更便捷的模态对话框。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "IBM ends sales of OS/2, December 16, 2005",
+    "title_cn": "IBM于2005年12月16日停止销售OS/2系统",
+    "summary_cn": "本文简要回顾了IBM曾经的主力操作系统OS/2的命运。作为本应接替MS-DOS的巨头产物，OS/2在市场上却扮演了艰难的“挑战者”角色，最终于2005年底正式走向终结，成为科技历史上的一个时代印记。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/ibm-ends-sales-of-os-2-december-16-2005/?utm_source=rss&utm_medium=rss&utm_campaign=ibm-ends-sales-of-os-2-december-16-2005",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "A Lean introduction to dependent types",
+    "title_cn": "Lean 依赖类型简明介绍",
+    "summary_cn": "本文使用 Lean 4 语言对依赖类型（dependent types）进行了简要介绍。文章旨在通过直观的动机展示这一深奥概念的实用价值，为读者提供一个轻量级的入门体验，并为后续深入探讨奠定基础。",
+    "source": "eli.thegreenplace.net",
+    "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Pell’s equation and Chebyshev’s polynomials",
+    "title_cn": "佩尔方程与切比雪夫多项式",
+    "summary_cn": "本文介绍了数学史上的经典方程——佩尔方程（x² − n y² = 1），追溯了其从古希腊、印度数学家到费马的悠久历史，并探讨了它与切比雪夫多项式之间的奇妙联系。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+    "score": 2,
+    "angle": ""
+  }
+]
