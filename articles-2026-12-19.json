@@ -1,0 +1,146 @@
+[
+  {
+    "title_en": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+    "title_cn": "无处不在的相机",
+    "summary_cn": "知名开发者本·桑多夫斯基对iPhone 18 Pro进行了深度评测。他指出，这是首款真正力求成为“专业相机”的iPhone，通过引入可变光圈和内置Pro控制功能，让手机摄影不再只是单纯记录，而是拥有了真正的创作过程。",
+    "source": "daringfireball.net",
+    "url": "https://www.lux.camera/iphone-18-pro-review/",
+    "score": 7,
+    "angle": "从“iPhone终于能当微单用了吗？”切入，重点讨论新增的可变光圈和专业控制功能对普通人日常拍照和伪大片创作的实际帮助，引发摄影爱好者和换机族的共鸣。"
+  },
+  {
+    "title_en": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+    "title_cn": "泰勒·斯塔尔曼关于iPhone Duo的摄影师评测",
+    "summary_cn": "针对许多用户担心iPhone Duo相机系统而犹豫是否购买的焦虑，本文作者泰勒·斯塔尔曼从专业摄影师的角度出发，消除了这种不必要的顾虑，为纠结于选择Duo还是Pro系列相机的消费者提供了切实的购买参考。",
+    "source": "daringfireball.net",
+    "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "Ben Sandofsky’s iPhone Duo Camera Review",
+    "title_cn": "本·桑多夫斯基的 iPhone Duo 相机评测",
+    "summary_cn": "知名摄影App开发者本·桑多夫斯基评测了iPhone Duo的相机性能。尽管批评者认为其配置不及Pro版不适合重要旅行，但Duo依然能拍摄出令人惊艳的照片，对严肃的手机摄影爱好者具有很高的探讨价值。",
+    "source": "daringfireball.net",
+    "url": "https://www.lux.camera/iphone-duo-camera-review/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "title_cn": "搜索开放数据门户并将数据导入 Datasette (Datasette Advent 第 18 天)",
+    "summary_cn": "本文介绍了 Datasette Advent 活动推出的两个新插件。其中 `datasette-import-from-url` 支持通过粘贴 URL 直接将 CSV、TSV 和 JSON 数据导入表格，极大地简化了数据收集与管理的流程，提升了数据处理效率。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "ijson-pyodide 3.6.0.post1",
+    "title_cn": "ijson-pyodide 3.6.0.post1 版本发布",
+    "summary_cn": "开发者 Simon Willison 推出了 `ijson-pyodide` 3.6.0.post1 版本。由于官方 Python 流式 JSON 解析库 ijson 尚未在 PyPI 上提供 WebAssembly/Pyodide 轮子文件，他暂时发布了此版本作为过渡方案，方便用户在浏览器端使用。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "The Talk Show: ‘Scheme Theorists’",
+    "title_cn": "“阴谋论者”",
+    "summary_cn": "本期《The Talk Show》播客中，Nilay Patel回归作客，幽默回顾了科技界“风平浪静”的2026年，并探讨了相关的科技话题与赞助商产品。",
+    "source": "daringfireball.net",
+    "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+    "title_cn": "iPhone 双机组合被马克斯·布朗利评为年度手机",
+    "summary_cn": "知名科技博主马克斯·布朗利（MKBHD）凭借其跨平台的专业视角，将iPhone的双机组合评选为年度手机。本文作者高度认可其测评权威性，认为观看他的视频能省去对比各大手机的时间，是了解数码产品的最佳途径。",
+    "source": "daringfireball.net",
+    "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Reading List 12/19/26",
+    "title_cn": "阅读清单 12/19/26",
+    "summary_cn": "本期阅读清单聚焦全球经济与能源前沿趋势，探讨了美国房地产衰退、中国汽车制造业产能过剩、未来油气需求走向，以及Fervo公司获得48亿美元地热融资等核心议题，为您梳理宏观经济与绿色能源的最新变革。",
+    "source": "construction-physics.com",
+    "url": "https://www.construction-physics.com/p/reading-list-121926",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Premium: The Hater's Guide to Supermicro",
+    "title_cn": "超微电脑（Supermicro）黑粉指南",
+    "summary_cn": "本文深度剖析了AI服务器巨头超微电脑（Supermicro）的暗面。作为英伟达的重要GPU客户，该公司不仅曾卷入财务丑闻与循环融资风波，更在2019年遭遇纳斯达克退市，并在2024年再次面临退市危机，揭示了其繁荣背后的巨大隐患。",
+    "source": "wheresyoured.at",
+    "url": "https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Baldur’s Gate II",
+    "title_cn": "《博德之门2》",
+    "summary_cn": "本文讲述了经典无限引擎游戏《博德之门2》的开发故事。由于制作团队不断膨胀的野心和持续的加料，该游戏成为了一个项目规模彻底失控的经典案例。开发人员总是不断地往游戏里塞入新的内容和区域，造就了这部游戏庞大而混乱的传奇。",
+    "source": "filfre.net",
+    "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-open-data-search 0.1a0",
+    "title_cn": "datasette-open-data-search 0.1a0 版本发布",
+    "summary_cn": "知名开发者 Simon Willison 推出了全新插件 datasette-open-data-search 0.1a0。该插件作为其最新技术展示视频中的核心工具之一，旨在提升开源数据门户的搜索与探索体验，进一步丰富了 Datasette 生态。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+    "title_cn": "《万物的终结》作者：M·约翰·哈里森 ★⯪☆☆☆",
+    "summary_cn": "本文是一篇对科幻小说《万物的终结》的差评。评论者认为该书令人失望，充斥着老套的科幻陈词滥调和冗长的文字。它既没有节奏感，也未能提出有趣的问题，试图营造氛围却无法引发读者共鸣，是一部缺乏吸引力的作品。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Actiplaque: Options for discolored Activision labels",
+    "title_cn": "动视游戏卡带标签变色的应对方案",
+    "summary_cn": "本文介绍了雅达利2600平台上动视（Activision）卡带标签上常见的斑点状变色奇特现象——“Actiplaque”，并探讨了导致这种复古游戏卡带标签老化的原因及修复选项。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-import-from-url 0.1a1",
+    "title_cn": "datasette-import-from-url 0.1a1 发布",
+    "summary_cn": "本文介绍了 Datasette 生态的新插件 datasette-import-from-url 0.1a1 的发布信息。该插件由 Simon Willison 在最新的开源数据门户探索视频中演示，旨在简化数据的导入流程，提升数据处理效率。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Connecting statistics and complex analysis",
+    "title_cn": "连接统计学与复分析",
+    "summary_cn": "本文介绍了一篇将基础统计学与复分析新成果联系起来的学术论文。文章通过定义多项式零点的 $r$-方差，探讨了数学中不同领域之间的奇妙交叉与深层联系，展现了数学理论的统一之美。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week in Package Management: 19 December 2026",
+    "title_cn": "2026年12月19日",
+    "summary_cn": "本文汇总了本周全球包管理领域的最新动态，涵盖了各大软件仓库的版本发布、重要安全漏洞预警以及相关的深度技术文章，为开发者和系统管理员提供及时全面的行业资讯更新。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+    "score": 2,
+    "angle": ""
+  }
+]
