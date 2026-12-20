@@ -1,0 +1,101 @@
+[
+  {
+    "title_en": "Two Years of FIRE - what's worked, what hasn't",
+    "title_cn": "哪些方法管用，哪些行不通",
+    "summary_cn": "本文回顾了作者辞职并践行“财务独立，提前退休”（FIRE）生活方式两年的真实体验。作者探讨了在这期间哪些财务和生活规划策略取得了成效，又有哪些计划最终失效，为渴望实现提前退休的人提供了宝贵的现实参考。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+    "score": 8,
+    "angle": "以“30/40岁裸辞提前退休，两年后我后悔了吗？”为切入点，结合当代年轻人对“内卷”的厌倦和对自由的向往，盘点提前退休的真实生活状态与避坑指南，极易引发共鸣和讨论。"
+  },
+  {
+    "title_en": "Brilliant Computer Chip Diné Weaving",
+    "title_cn": "绝妙的计算机芯片纳瓦霍编织",
+    "summary_cn": "纳瓦霍族第四代传统织女玛丽卢·舒尔茨（Marilou Schultz）将古老的手工编织技艺与现代科技完美结合。自1994年受英特尔委托创作奔腾芯片织物以来，她开创了用传统垂直织机织造硅片图案的先河，展现了传统文化与硬核科技的奇妙碰撞。",
+    "source": "righto.com",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "score": 8,
+    "angle": "可以从“当传统非遗手艺人遇上硬核科技”切入，用“纳瓦霍阿姨用传统织布机复刻英特尔芯片”作为反差感爆棚的标题，吸引关注传统文化、科技跨界或手工DIY的年轻群体，制造“活久见”的视觉震撼。"
+  },
+  {
+    "title_en": "It’s already too late",
+    "title_cn": "一切都太迟了",
+    "summary_cn": "本文批判了Anthropic公司最新的AI末日论宣传，指出其一方面渲染未来人工智能的恐惧，另一方面却垄断技术、切断公众获取知识的通道，展现出“只许州官放火，不许百姓点灯”的双标行径。",
+    "source": "geohot.github.io",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "score": 8,
+    "angle": "从大厂垄断AI技术与普通人的对立切入，探讨“AI末日论是不是科技巨头用来筑墙垄断的幌子”，引发大众对技术平权和阶级固化的焦虑与共鸣。"
+  },
+  {
+    "title_en": "Quoting Maciej Cegłowski",
+    "title_cn": "引用麦iej·切格沃夫斯基 (Maciej Cegłowski)",
+    "summary_cn": "实际使用过AI编程和数据处理的人深信其具变革性；而人文社科领域的观察者则倾向于将其视为炒作和侵权工具。这反映出实践体验对AI技术评价的关键影响。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "score": 7,
+    "angle": "为什么程序员和文科生对AI的看法完全两个极端？你是哪一种？"
+  },
+  {
+    "title_en": "WorkOS: Give AI Agents Their Own Identity",
+    "title_cn": "赋予AI代理它们自己的身份",
+    "summary_cn": "随着AI代理成为互联网的新用户，身份验证面临全新挑战。WorkOS推出的Agent Auth为AI代理提供专属身份，支持绑定用户、范围令牌、日志记录与权限撤销，让管理员能够轻松监控和控制AI代理的访问活动。",
+    "source": "daringfireball.net",
+    "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "title_cn": "datasette.io（以及 Datasette 降临日历）是如何基于 Datasette 构建的（降临日第 19 天）",
+    "summary_cn": "本文揭秘了 datasette.io 网站及降临日历背后的技术架构，详细介绍了它们如何完全基于 Datasette 构建，并分享了利用 MacWhisper 和 Claude Code 高效生成视频文字稿页面的幕后故事。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Winter solstice",
+    "title_cn": "冬至",
+    "summary_cn": "本文介绍了2026年冬至的具体发生时间（世界协调时12月21日20:50），并指出此时北半球迎来冬至，而南半球则是夏至。文章以北半球视角出发，探讨了冬至的天文意义与相关科学常识。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Finding hay in a haystack",
+    "title_cn": "在草堆里找干草",
+    "summary_cn": "本文介绍了一种颠覆常识的数学现象——“在草堆里找干草”，用来形容构造最常见情况却极其困难的问题。作者以“正规数”（其数字在所有进位制中均匀分布）为例，探讨了数学世界中看似普遍却极难证明的奇妙规律。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "How to use heat sinks",
+    "title_cn": "如何使用散热片",
+    "summary_cn": "本文简要回顾了电脑散热片的发展历程，指出散热片直到486芯片时代才开始广泛应用于处理器等核心芯片上，在此之前它们主要隐藏在电源和电压调节器中。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Tensor rank",
+    "title_cn": "张量秩",
+    "summary_cn": "本文介绍了张量秩的概念及其与矩阵秩的区别。矩阵秩可通过高斯消元法轻松计算，而张量秩的计算则极其困难。任何张量都可以分解为若干个秩为1的张量的和，所需的最小数量即为该张量的秩。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+    "title_cn": "用TMS9995汇编语言实现的位 banging 串口（附：托米导师原理图！）",
+    "summary_cn": "本文介绍了一种使用TMS9995汇编语言在Tomy Tutor电脑上实现位 banging 串口传输的技术，并罕见地公开了该复古电脑的硬件原理图，为复古计算爱好者提供了极具价值的硬核技术参考。",
+    "source": "oldvcr.blogspot.com",
+    "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+    "score": 2,
+    "angle": ""
+  }
+]
