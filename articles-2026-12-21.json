@@ -1,0 +1,119 @@
+[
+  {
+    "title_en": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+    "title_cn": "廉价ZigBee人体存在传感器 ★★★★☆",
+    "summary_cn": "本文评测了一款售价仅需1.85至4英镑的超便宜ZigBee人体红外传感器（AOYAN AY-204Z）。虽然价格白菜，但它体积极其小巧，能通过ZHA秒连HomeAssistant，且支持灵敏度等多种自定义配置，性价比极高。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
+    "score": 8,
+    "angle": "以“10几块钱把出租屋/家变智能”为切入点，主打省钱党福音、薅羊肉攻略，配合“懒人进屋自动开灯”的使用场景，吸引对智能家居感兴趣但预算有限的年轻群体。"
+  },
+  {
+    "title_en": "Human Knowledge and Misuse Risk",
+    "title_cn": "人类知识与滥用风险",
+    "summary_cn": "随着人工智能技术的迅猛发展，国家层面可能会产生限制教育普及的动机。这篇文章探讨了AI时代下知识获取权力的潜在转变，以及随之而来的社会控制与滥用风险问题，引发对未来教育命运的深思。",
+    "source": "borretti.me",
+    "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+    "score": 7,
+    "angle": "从“以后上学还要不要卷？”切入，探讨AI时代普通人是否还有必要寒窗苦读，以及国家减少教育投入的隐忧，引发关于阶层固化和知识垄断的焦虑讨论。"
+  },
+  {
+    "title_en": "The biggest CRT ever made: Sony’s PVM-4300",
+    "title_cn": "索尼 PVM-4300",
+    "summary_cn": "本文介绍了索尼于1989年在日本推出、被誉为有史以来最大的特丽珑显像管（CRT）电视——KV-45ED1（又称PVM-4300）。这款巨型复古显示设备随后于1990年少量进口到美国，见证了CRT技术的巅峰时刻。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-crt-ever-made-sonys-pvm-4300",
+    "score": 7,
+    "angle": "从复古电子产品、怀旧收藏或“赛博朋克/像素风游戏终极装备”切入，展示这台罕见的巨型索尼CRT电视，引发复古数码爱好者的猎奇与讨论。"
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在Commodore 64上安装应用",
+    "summary_cn": "本文带你穿越回1986年，体验在古董电脑Commodore 64上安装程序的复古过程。当时没有应用商店和网络，人们只能通过购买实体杂志来获取程序代码，感受纯粹的极客浪漫。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 7,
+    "angle": "以“假装在1986年用古董电脑上网/装软件”为噱头，引发年轻人对赛博祖传设备的猎奇与互动。"
+  },
+  {
+    "title_en": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "title_cn": "`<datasette-lite>` Web 组件（Datasette 圣诞日历第 20 天）",
+    "summary_cn": "本文介绍了 `<datasette-lite>` Web 组件。Datasette Lite 借助 Pyodide 和 WebAssembly 技术，能够直接在浏览器中完整运行 Datasette，为用户在网页端部署和展示数据提供了极大的便利。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "A Two-Minute Taste of Newsmax",
+    "title_cn": "看看Newsmax的离谱言论",
+    "summary_cn": "本文讽刺了美国Newsmax电视台的一则荒谬新闻。梅拉尼娅·特朗普的高级顾问马克·贝克曼竟在该节目中为其争取2027年诺贝尔和平奖，主持人甚至宣称全球严肃外交圈正在认真讨论此事，遭到作者无情嘲讽。",
+    "source": "daringfireball.net",
+    "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Shape vs Position",
+    "title_cn": "形状与位置",
+    "summary_cn": "本文探讨了开普勒第一定律的常被忽视的细节。通常人们关注的是行星轨道为椭圆而非正圆（形状），而作者指出，真正更重要的强调点其实是太阳并不位于椭圆的中心，而是位于其中一个焦点上（位置）。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Weekly Update 535: Live From Oslo With Stefán",
+    "title_cn": "来自奥斯陆与斯特凡的现场直播",
+    "summary_cn": "本期周报记录了作者在奥斯陆与斯特凡会面，共同规划数据泄露查询网站 HIBP 的未来发展。双方在 2026 年全员离线会议中达成共识，核心议题是如何全面利用 AI 技术来辅助编写代码。",
+    "source": "troyhunt.com",
+    "url": "https://www.troyhunt.com/weekly-update-535/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette Files (Datasette Advent Day 21)",
+    "title_cn": "Datasette 文件管理插件 (Datasette 圣诞日历第 21 天)",
+    "summary_cn": "本文介绍了 Datasette 的一个新插件 datasette-files，它为 Datasette 数据库提供了强大的文件存储与管理功能。用户可以将文件内容存储在 BLOB 表、文件系统或对象存储中，并将其附加到现有记录上。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "A Link To Links About Links",
+    "title_cn": "关于链接的链接合集",
+    "summary_cn": "本文作者对网页超链接表达了强烈的热爱，认为链接是整个互联网的基石。作者回顾了自己过去关于链接的多篇文章，探讨了超链接如何对社会产生深远影响，甚至因为其具有颠覆性和变革性的力量而让大公司感到畏惧。",
+    "source": "blog.jim-nielsen.com",
+    "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+    "title_cn": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+    "summary_cn": "处理失败",
+    "source": "minimaxir.com",
+    "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "The NetBSD Underneath: Xen, NVMM and ZFS",
+    "title_cn": "The NetBSD Underneath: Xen, NVMM and ZFS",
+    "summary_cn": "处理失败",
+    "source": "it-notes.dragas.net",
+    "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "NYC’s venture capitalists need to love themselves",
+    "summary_cn": "处理失败",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 0,
+    "angle": ""
+  }
+]
