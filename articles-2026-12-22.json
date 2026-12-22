@@ -1,0 +1,155 @@
+[
+  {
+    "title_en": "Quoting Artificial Analysis",
+    "title_cn": "引用人工智能分析（Artificial Analysis）",
+    "summary_cn": "Anthropic发布了Claude Opus 5.6与Sonnet 5.6。其中Opus 5.6登顶人工智能分析指数榜首，其任务成本不到Fable 5.2的一半，且在各努力水平下表现均极为强劲，性能实现显著跃升。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "score": 8,
+    "angle": "聚焦“打工人/学生党必备的AI平替/降本增效神器”，重点突出新版Claude性能超越对手但成本减半，用“花更少钱用最强AI”的痛点吸引大众关注。"
+  },
+  {
+    "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "title_cn": "Anthropic发布Claude 5.6 Sonnet和Opus，前提是它们愿意为你工作",
+    "summary_cn": "Anthropic近日发布了全新的Claude 5.6 Sonnet和Opus模型。在价格保持不变的情况下，新模型性能大幅提升，使用额度翻倍，并为订阅用户提供假期免费重置福利，堪称圣诞前的重磅升级。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "score": 8,
+    "angle": "聚焦“额度翻倍”和“假期免费福利”，以打工人/学生党如何利用新Claude高效摸鱼或假期逆袭为切入点，制造“白嫖福利”和“AI生产力暴涨”的强反差话题。"
+  },
+  {
+    "title_en": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "title_cn": "疑似ShinyHunters黑客成员被起诉，谋杀雇凶细节曝光",
+    "summary_cn": "美国司法部解封了一份起诉书，指控两名法国国民涉嫌参与知名数据盗窃与勒索黑客组织ShinyHunters。与此同时，该网络犯罪团伙的头目在荷兰法庭面临谋杀雇凶指控，其被指控密谋杀害其中一名法国嫌疑人及一名谷歌安全研究员。",
+    "source": "krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "score": 8,
+    "angle": "惊天大瓜！顶级黑客团伙不仅偷数据，竟然还上演“黑吃黑”买凶杀人？从网络犯罪直接升级为悬疑犯罪大片，这剧情比美剧还刺激！带你吃瓜科技圈的惊悚现实版。"
+  },
+  {
+    "title_en": "What's that file on your computer?",
+    "title_cn": "你电脑里的那个文件是什么？",
+    "summary_cn": "作者对允许第三方全权访问和控制个人电脑的新技术表达了强烈担忧。这种AI或自动化程序不仅能在本地执行任务，还将用户的隐私彻底暴露给第三方，引发了对数字安全和隐私泄露的警惕。",
+    "source": "idiallo.com",
+    "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+    "score": 8,
+    "angle": "以“大数据时代的隐私危机”或“警惕电脑里的未知文件”切入，结合网文/悬疑风格（如“特警敲门前最后听到的问题”），引发普通人对个人隐私和电脑安全的恐慌与好奇，讨论AI与第三方软件的监控边界。"
+  },
+  {
+    "title_en": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
+    "title_cn": "便宜的ZigBee光照度传感器 ★★★★☆",
+    "summary_cn": "本文评测了一款售价仅3英镑的HOBEIAN ZG-106Z ZigBee光照度传感器。该设备采用CR2450纽扣电池供电，功能单一但表现优秀，能准确反馈环境光照强度，是打造智能家居自动化的性价比之选。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/",
+    "score": 7,
+    "angle": "聚焦“3英镑（约30元人民币）的极极致性价比”，主打租房党或智能家居新手如何用白菜价实现“自动关窗帘/智能调光”的高级感生活，吸引眼球且实用。"
+  },
+  {
+    "title_en": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+    "title_cn": "我们能在2027年解锁通用机器人技术吗？",
+    "summary_cn": "本文探讨了人工智能领域最重要却常被忽视的趋势——通用机器人技术。专家塞尔吉奥·莱文深入分析了这一技术的发展现状，并探讨了我们在2027年实现通用机器人落地的可能性与未来挑战。",
+    "source": "dwarkesh.com",
+    "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+    "score": 7,
+    "angle": "聚焦“2027年通用机器人会取代哪些工作/改变生活吗？”这一极具未来感和焦虑感的话题，结合科幻照进现实的视觉素材，切入普通人对未来科技变革的担忧与好奇。"
+  },
+  {
+    "title_en": "[Sponsor] Queue: Your New Contacts App",
+    "title_cn": "你的全新通讯录App",
+    "summary_cn": "Queue是一款专为苹果生态打造的免费私密通讯录App。它能深度整合iMessage、WhatsApp、邮件、通话及日历等信息，利用苹果端侧AI生成对话摘要，自动生成人际关系时间轴，智能提醒你与好友保持互动，告别遗忘。",
+    "source": "daringfireball.net",
+    "url": "https://queue.community/?ref=df-post",
+    "score": 5,
+    "angle": "[“艾瑞巴蒂！iPhone自带的通讯录简直弱爆了！”以拯救社恐、防止“友尽”为切入点，安利这款能自动总结聊天记录、智能提醒回消息的神仙App，主打“让AI帮维系人际关系”的新奇体验。]"
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "纽约的风险投资家们该自爱一点了",
+    "summary_cn": "本文指出纽约风险投资家们存在自卑心态，他们过度迎合那些厌恶纽约及当地科技圈的硅谷巨头以寻求认可。作者呼吁纽约VC找回自我价值，停止谄媚，展现出这座全球伟大城市应有的底气与自信。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Post-quantum digital signatures",
+    "title_cn": "后量子数字签名",
+    "summary_cn": "目前绝大多数数字签名依赖于大整数分解和离散对数难题，但这些数学难题在未来量子计算机面前将迎刃而解。为了应对这一潜在威胁，研究和部署能够抵御量子攻击的后量子数字签名已成为密码学领域的重要发展方向。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "What happened to Maxtor hard drives",
+    "title_cn": "迈拓（Maxtor）硬盘怎么了？",
+    "summary_cn": "本文简述了知名硬盘品牌迈拓（Maxtor）的结局。2005年底，希捷（Seagate）宣布以18亿美元收购竞争对手迈拓，交易于2006年完成。收购后，希捷大幅裁员，裁减了迈拓一半的前员工，昔日巨头就此没落。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette Files (Datasette Advent Day 21)",
+    "title_cn": "Datasette 文件管理插件 (Datasette 圣诞日历第 21 天)",
+    "summary_cn": "本文介绍了 Datasette 的新插件 `datasette-files`，它为该平台添加了文件存储与管理功能。文件内容可通过 BLOB 表、文件系统或对象存储（如 S3）进行存储，并能灵活附加到现有记录中。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "2026 was another great year for this blog",
+    "title_cn": "2026年对这个博客来说又是丰收的一年",
+    "summary_cn": "作者回顾了其博客在2026年的亮眼成绩，全年共发布121篇文章，其中47篇登上Hacker News等热门聚合网站。下半年更新频率翻倍，全年独立访客达到约150万，流量较去年增长了三成。",
+    "source": "seangoedecke.com",
+    "url": "https://seangoedecke.com/2026-wrapup/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "VC time travelling in Emacs",
+    "title_cn": "在 Emacs 中进行版本控制的时间旅行",
+    "summary_cn": "本文介绍了如何在 Emacs 中利用内置功能进行代码考古（即版本控制的时间旅行）。作者指出，虽然第三方插件 `git-timemachine` 曾广受欢迎却已疏于维护，但 Emacs 本身自带的功能同样能轻松实现查看文件历史版本的需求。",
+    "source": "entropicthoughts.com",
+    "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "My challenge to everyone making TLA+ model checkers",
+    "title_cn": "我向所有制作 TLA+ 模型检查器的人发起挑战",
+    "summary_cn": "本文指出2026年TLA+模型检查器数量呈爆发式增长，从年初的2个激增至年末的22个。这种现象反映了形式化验证工具开发领域的新变化与技术挑战，引发了社区对构建此类工具的热潮。",
+    "source": "buttondown.com/hillelwayne",
+    "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "A Link To Links About Links",
+    "title_cn": "关于链接的链接合集",
+    "summary_cn": "本文作者表达了对网页超链接的无限热爱，并回顾了自己关于链接的多篇文章。文章探讨了链接作为互联网基石的深远社会影响，指出其具有颠覆性和变革性的力量，甚至让大公司感到畏惧。",
+    "source": "blog.jim-nielsen.com",
+    "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "A Two-Minute Taste of Newsmax",
+    "title_cn": "A Two-Minute Taste of Newsmax",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
+    "score": 0,
+    "angle": ""
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "How to install an app on your Commodore 64",
+    "summary_cn": "处理失败",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 0,
+    "angle": ""
+  }
+]
