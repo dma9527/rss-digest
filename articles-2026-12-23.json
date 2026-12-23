@@ -1,0 +1,110 @@
+[
+  {
+    "title_en": "Quoting Boris Cherny",
+    "title_cn": "引用鲍里斯·切尔尼（Boris Cherny）的观点",
+    "summary_cn": "人工智能编程工具Claude Code的代码贡献率在短短一年多的时间里，从最初的个位数飙升至如今的近100%。作者甚至表示自己已经一年多没有亲手写过一行代码，标志着软件开发领域正经历深刻的自动化变革。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "score": 8,
+    "angle": "分享“我失业了吗？一个程序员宣布：我已经一年多没亲手写过一行代码了”，制造焦虑与讨论度，探讨AI时代普通人的核心竞争力与职业转型。"
+  },
+  {
+    "title_en": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
+    "title_cn": "使用廉价的Zigbee传感器检测污水管溢流 (Z3-SJ / SNZB-05P)",
+    "summary_cn": "作者因公共污水管堵塞导致马路厕所倒灌而苦恼，于是通过使用廉价的Zigbee传感器（如Z3-SJ和SNZB-05P），DIY了一套低成本的污水管溢流监测方案，有效避免了恶心且麻烦的淹水危机，实现了居家排水问题的智能化预警。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/",
+    "score": 8,
+    "angle": "从“独居/租房防灾指南”或“低成本智能家居改装”切入。重点吐槽排泄物倒灌的恐怖经历（抓人眼球），然后反转安利几十块钱的Zigbee传感器如何拯救全家，主打一个“极客拯救生活”的实用干货风。"
+  },
+  {
+    "title_en": "The 2026 Hater's Guide To The AI Bubble",
+    "title_cn": "2026年反AI泡沫者指南",
+    "summary_cn": "本文聚焦于当前大热的AI行业，作者以独特的“反向”视角探讨了AI泡沫的破裂与现状，并附带了相关的年度订阅优惠推广，展现了对人工智能发展理性的冷思考。",
+    "source": "wheresyoured.at",
+    "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+    "score": 7,
+    "angle": "从打工人或普通消费者视角切口，吐槽“今年还要被AI割韭菜吗”，结合“AI泡沫要破”的焦虑感和省钱攻略，引发共鸣与讨论。"
+  },
+  {
+    "title_en": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "title_cn": "在 Datasette 中使用 OpenTelemetry 追踪来修复慢 SQL（Datasette 日历活动第 22 天）",
+    "summary_cn": "本文介绍了如何利用 OpenTelemetry 追踪技术诊断和优化 Datasette 中的慢 SQL 查询。作者 Alex Garcia 通过实际案例展示了在包含 700 万条航班数据的仪表盘中，如何借助该技术精准定位并解决性能瓶颈问题。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "datasette-export-database 0.3a3",
+    "title_cn": "datasette-export-database 0.3a3 版本发布",
+    "summary_cn": "开源数据工具插件 datasette-export-database 发布 0.3a3 版本。本次更新修复了一个严重的安全性漏洞，该漏洞允许通过带有恶意的文件名在导出数据库时触发代码执行，而该漏洞是由 AI 模型 Claude Opus 5.6 在集成过程中意外发现并定位的。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+    "title_cn": "技术停滞是建筑业生产力低下的幕后原因吗？",
+    "summary_cn": "建筑技术相对停滞不前，几十年来建造房屋的工具和方法似乎没有发生太大变化。",
+    "source": "construction-physics.com",
+    "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "An overview of inference economics",
+    "title_cn": "推理经济学概览",
+    "summary_cn": "本文深入探讨了大语言模型（LLM）中提供单个Token服务的实际成本及其背后的核心驱动因素，详细解析了硬件配置、激活参数量、批处理技术以及资源利用率对算力成本的深远影响。",
+    "source": "martinalderson.com",
+    "url": "https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "llm-anthropic 0.32",
+    "title_cn": "llm-anthropic 0.32 版本发布",
+    "summary_cn": "本文介绍了开源工具 `llm-anthropic` 0.32 版本的更新内容。该版本主要进行了模型库升级，正式新增了 `claude-opus-5.6` 和 `claude-sonnet-5.6` 两款 Anthropic 的最新大语言模型支持。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "asgi-gzip 0.4",
+    "title_cn": "asgi-gzip 0.4 版本发布",
+    "summary_cn": "开发者 Simon Willison 发布了 asgi-gzip 0.4 版本。该开源库用于为 ASGI 应用提供 gzip 压缩支持，其实现灵感和更新机制来源于对 Starlette 库同类功能的模仿与追踪。新版本主要跟进了 Starlette 最新的实现。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week in Source Control: 23 December 2026",
+    "title_cn": "2026年12月23日",
+    "summary_cn": "本期版本控制周报汇总了本周全球代码托管平台与版本控制工具领域的最新软件版本发布、安全公告及深度技术文章，帮助开发者和技术团队快速掌握行业动态与安全更新。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/23/this-week-in-source-control.html",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Dec '26 Notes",
+    "title_cn": "2026年12月手记",
+    "summary_cn": "作者在中断博客六个月后再次回归，分享其月度手记。期间他因忙于数学硕士学业而暂停更新，学业结束后，他又花费了大量时间来改进用于渲染个人网站的Common Lisp程序。",
+    "source": "susam.net",
+    "url": "https://susam.net/26l.html",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "The Egghead breach of 2000",
+    "title_cn": "The Egghead breach of 2000",
+    "summary_cn": "处理失败",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/the-egghead-breach-of-2000/?utm_source=rss&utm_medium=rss&utm_campaign=the-egghead-breach-of-2000",
+    "score": 0,
+    "angle": ""
+  }
+]
