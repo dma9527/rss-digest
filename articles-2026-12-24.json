@@ -1,0 +1,56 @@
+[
+  {
+    "title_en": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+    "title_cn": "感受运动——一款四合一Zigbee传感器（_TZE284_gnpflcoq TS0601）",
+    "summary_cn": "本文评测了一款售价约6英镑的四合一Zigbee传感器，它集成了毫米波人体存在检测、光照度、温度和湿度监测功能，采用两节AAA电池供电。不过，它在Home Assistant的ZHA集成中需要额外配置才能正常使用。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+    "score": 7,
+    "angle": "不到35元买到“毫米波+温湿度+光照”四合一神器！体积小巧免打孔，如何用它打造全屋真智能？（顺便避坑Home Assistant配置小痛点）"
+  },
+  {
+    "title_en": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "title_cn": "一台搭载AMD RDNA3 GPU Metal驱动的ARM架构黑苹果",
+    "summary_cn": "本文介绍了一台基于ARM架构（Ampere Altra Max 128核CPU）的Thelio Astra工作站成功原生运行macOS的极客项目，并为其搭载的AMD RDNA3 GPU开发了Metal驱动，实现了硬件加速。",
+    "source": "jeffgeerling.com",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Clint Eastwood Dies at 96",
+    "title_cn": "克林特·伊斯特伍德于96岁去世",
+    "summary_cn": "本文悼念了传奇影星兼导演克林特·伊斯特伍德。他凭借《荒野大镖客》中的无名客和《肮脏的哈里》等经典硬汉形象，超越了电影本身，成为深深镌刻在世界文化符号中的传奇人物。",
+    "source": "daringfireball.net",
+    "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+    "score": 5,
+    "angle": "传奇巨星陨落的情怀杀！盘点克林特·伊斯特伍德那些影响了几代人的经典硬汉台词与穿搭，致敬真正的电影活化石。"
+  },
+  {
+    "title_en": "Dec '26 Notes",
+    "title_cn": "2026年12月手记",
+    "summary_cn": "作者在中断博客更新六个月后回归，分享了近期的生活与动态。此前因忙于数学硕士学业而暂停写作，学业结束后，他原本计划优化用于渲染该网站的Common Lisp程序，但这项工作花费的时间比预期要长得多。",
+    "source": "susam.net",
+    "url": "https://susam.net/26l.html",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "The first web server",
+    "title_cn": "第一个网络服务器",
+    "summary_cn": "本文简要回顾了1990年12月下旬这一关键历史时刻。当时，在瑞士工作的英国计算机科学家蒂姆·伯纳斯-李正在开发万维网（World Wide Web），并诞生了世界上第一个网络服务器，悄然开启了互联网的新纪元。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette Edit (Datasette Advent Day 23)",
+    "title_cn": "Datasette Edit (Datasette 圣诞日历第23天)",
+    "summary_cn": "本文介绍了全新推出的 Datasette Edit 工具。它演变自 Datasette Lite，基于浏览器运行，旨在帮助用户更加便捷地创建、修改和清理 SQLite 数据库文件，带来全新的数据库处理体验。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "score": 3,
+    "angle": ""
+  }
+]
