@@ -1,0 +1,92 @@
+[
+  {
+    "title_en": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+    "title_cn": "《萨斯卡通莓：自然世界中的丰饶与互惠》作者：罗宾·沃尔·金默勒 ★★★★☆",
+    "summary_cn": "本书通过图文并茂的形式，探讨了自然界中的“礼物经济”。以萨斯卡通莓为例，书中生动描绘了果树慷慨馈赠鸟类、鸟类通过传播种子进行回馈的生态互惠现象，引导读者反思人与自然的关系及现代消费观念。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+    "score": 8,
+    "angle": "从现代人生活痛点（如消费主义内卷、压力大）切入，对比自然界“不内耗、讲互惠”的礼物经济，主打治愈系慢生活与环保理念，分享“大自然教给我们的生存哲学”。"
+  },
+  {
+    "title_en": "Time names the computer its person of the year, 1982",
+    "title_cn": "《时代》杂志将计算机评为1982年度风云人物",
+    "summary_cn": "1982年12月26日，《时代》杂志打破传统，首次将“年度风云人物”（Machine of the Year）称号授予了一台非人类的机器——计算机。这一历史性决定标志着科技时代对人类社会的深远影响正式获得主流认可。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
+    "score": 7,
+    "angle": "早在1982年《时代》就把年度人物颁给电脑！带你看懂计算机是如何一步步改变人类历史的，评论区聊聊你拥有的第一台电脑是什么？"
+  },
+  {
+    "title_en": "Pelican brass band Christmas carols",
+    "title_cn": "鹈鹕铜管乐队演奏圣诞颂歌",
+    "summary_cn": "作者利用AI大模型Claude（Opus 5.6）创作了一场温馨有趣的互动动画。画面中，一群戴着节日盛装的棕色鹈鹕组成铜管乐队，在冬日码头为海豹观众演奏经典圣诞颂歌，展现了AI在创意视觉生成方面的独特魅力。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "title_cn": "我是如何构建和发布 Datasette 插件的（Datasette 圣诞日历第 25 天）",
+    "summary_cn": "本文分享了作者开发与发布 Datasette 插件的完整工作流。通过利用插件模板、GitHub Actions 自动化工具，并借助 Claude Code AI 编程助手的高效协助，让插件开发变得轻松快捷。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "title_cn": "在 dbshare.town 上与他人共享 SQLite 数据库（Datasette 圣诞日历第 24 天）",
+    "summary_cn": "本文介绍了 Alex Garcia 开发的 dbshare.town 项目。该工具利用支撑 Bluesky 的 AT 协议（AT Protocol），实现了 SQLite 数据库的便捷发布与共享，为数据分享提供了新颖的去中心化解决方案。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Another Southern Hemisphere classic computer Christmas",
+    "title_cn": "又一个南半球的经典电脑圣诞节",
+    "summary_cn": "本文记录了南半球独特的圣诞节氛围，结合了经典的电脑元素与节日记忆。作者通过图片展示了在温暖的南半球度过圣诞节的独特场景，展现了科技极客与节日传统的趣味碰撞。",
+    "source": "oldvcr.blogspot.com",
+    "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "My vibe-coded Go WiFi supplicant gets me online!",
+    "title_cn": "我的氛围编码 Go 语言 WiFi 客户端让我连上网了！",
+    "summary_cn": "本文介绍了一位开发者利用基于 Go 语言的 Linux 器具平台 gokrazy，在树莓派等设备上构建并运行诸如 router7 等个人网络项目，成功实现了通过自制 WiFi 客户端连接网络的高效极客体验。",
+    "source": "michael.stapelberg.ch",
+    "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "advent of places - colmor cutoff",
+    "title_cn": "地点降临 - 科尔莫峡谷",
+    "summary_cn": "本文是“地点降临”节日特辑的一部分，作者分享了对个人具有重要意义的地点。文章简要回顾了洛矶山脉铁路发展的有趣历史，指出面对群山险峻的地形，铁路公司曾修建了大量窄轨铁路，展现了独特的地域历史印记。",
+    "source": "computer.rip",
+    "url": "https://computer.rip/2026-12-25-advent-25.html",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Dec '26 Notes",
+    "title_cn": "2026年12月手记",
+    "summary_cn": "作者在中断博客更新六个月后再次回归，分享了近期的生活与工作状态。此前他因忙于攻读数学硕士学位而暂停写作，完成学业后，他又投入到用于渲染个人网站的 Common Lisp 程序的优化工作中。",
+    "source": "susam.net",
+    "url": "https://susam.net/26l.html",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week on The Analog Antiquarian",
+    "title_cn": "十四行诗，第一部分（127-154）",
+    "summary_cn": "本期《模拟古董商周报》聚焦莎士比亚十四行诗的后半部分（第127-154首）。作者在送上新年祝福的同时，宣布因假期休整，下期内容将在两周后恢复更新。",
+    "source": "filfre.net",
+    "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+    "score": 2,
+    "angle": ""
+  }
+]
