@@ -1,0 +1,74 @@
+[
+  {
+    "title_en": "\"Goodbye, World!\" A funeral for coding",
+    "title_cn": "“再见，世界！”——一场为编程举行的葬礼",
+    "summary_cn": "程序员社区罕有仪式感。在泰晤士报河畔的一场特别葬礼上，悼词与歌声取代了对未来的赞美，人们以庄严的仪式告别传统编程时代。这不仅是对经典的“Hello, World!”致敬，更是对人工智能时代软件开发范式巨变的深刻反思。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+    "score": 8,
+    "angle": "以“AI要取代程序员了吗？”为视觉切入点，用“程序员集体办葬礼”的猎奇事件吸引眼球，引发打工人对AI浪潮下职业焦虑的共鸣与讨论。"
+  },
+  {
+    "title_en": "Endings and Beginnings",
+    "title_cn": "结束与开始",
+    "summary_cn": "作者回顾过去一年的经历，坦言自己在1月份时曾断言AI模型能力已达巅峰，对软件工程的变革已然见顶。然而，随着今年大模型能力的飞跃式发展，彻底颠覆了他原有的认知，让他对未来的技术变革有了全新的世界观。",
+    "source": "lucumr.pocoo.org",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+    "score": 8,
+    "angle": "打脸现场！我曾以为AI写代码到头了，现实却狠狠打脸。普通人如何看待AI狂飙的时代？"
+  },
+  {
+    "title_en": "Should I take a pay cut for a new job?",
+    "title_cn": "我应该为了新工作而接受降薪吗？",
+    "summary_cn": "通常跳槽是为了涨薪，但有时新工作却伴随着降薪。本文探讨了当面临这种情况时，求职者是否应该接受降薪以及背后的权衡考量，帮助职场人在职业发展与经济回报之间做出理智的抉择。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
+    "score": 8,
+    "angle": "降薪跳槽到底是不是“脑子进水”？算完这笔账我悟了！结合职业赛道转型、长期收益与生活质量，教你如何评估“含泪降薪”的offer是否值得接。"
+  },
+  {
+    "title_en": "Managers, here's why you should still hire human engineers",
+    "title_cn": "经理们，这就是为什么你们依然应该招募人类工程师",
+    "summary_cn": "本文探讨了在AI大模型时代，科技公司管理者是否应该用AI软件工厂取代高薪的人类软件工程师。作者作为一名工程师认为，目前大模型的能力仍有不足，现在还远未到用AI完全替代人类工程师的时候。",
+    "source": "seangoedecke.com",
+    "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+    "score": 7,
+    "angle": "“AI能替代程序员了吗？大厂技术总监说：人类工程师依然是刚需！”引发职场共鸣。"
+  },
+  {
+    "title_en": "Publishing Git repos with a static site generator",
+    "title_cn": "使用静态网站生成器发布 Git 仓库",
+    "summary_cn": "利用 Git 的“哑协议”（dumb protocol），将公开的项目仓库从 GitHub 成功迁移到了自己的静态托管服务器上，实现了无需复杂后端即可低成本、只读托管 Git 仓库的目标。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Endings and Beginnings",
+    "title_cn": "结束与开始",
+    "summary_cn": "Armin Ronacher在年终总结中探讨了当前智能体工程（agentic engineering）的现状及未来趋势。文章指出，许多本应用丰富经验和声音来引导这一技术方向的人，目前却选择置身事外，这引发了作者的深深担忧与思考。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "title_cn": "对科林·珀西瓦尔的访谈",
+    "summary_cn": "本文是一篇基于Hacker News讨论的访谈衍生内容。作者分享了在使用AI编程智能体后，自己对技术债务的容忍度大幅下降的体验，探讨了编程效率提升如何改变开发者对代码质量与维护成本的传统权衡。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "★ Textism, Retooled and Rejoiced",
+    "title_cn": "重装上阵，狂欢再起",
+    "summary_cn": "本文以讽刺的笔调，分18个轻松的步骤探讨了如何在几乎不付出任何实际努力的情况下，既能满足个人欲望又能拯救世界，揭示并戏谑了当代网络语境下的某种空谈与躺平文化。",
+    "source": "daringfireball.net",
+    "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
+    "score": 4,
+    "angle": ""
+  }
+]
