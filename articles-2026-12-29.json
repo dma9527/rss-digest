@@ -1,0 +1,110 @@
+[
+  {
+    "title_en": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
+    "title_cn": "Anthropic在发现其桌面应用安装间谍软件和键盘记录器后（Mac和Windows双端），已将其移除",
+    "summary_cn": "AI巨头Anthropic被发现在其Mac和Windows的Claude桌面应用中悄悄安装了间谍软件和键盘记录器。这一事件引发公众对其软件安全及道德底线的强烈质疑，讽刺的是，这家宣称要拯救人类免受AI毁灭的公司，连自己软件的合规性都无法妥善处理。",
+    "source": "daringfireball.net",
+    "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+    "score": 8,
+    "angle": "以“号称拯救人类的AI大厂，竟然在用户电脑里偷偷装间谍软件？”为切入点，结合隐私安全焦虑与大厂翻车的吃瓜属性，引发用户对个人数据安全的讨论。"
+  },
+  {
+    "title_en": "How Anthropic Runs",
+    "title_cn": "Anthropic 是如何运作的",
+    "summary_cn": "人类员工正将大量工作委派给由高度自主、多智能体组成的AI集群，它们能够自由交流，全面改变了公司运作模式。",
+    "source": "daringfireball.net",
+    "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
+    "score": 8,
+    "angle": "人类员工竟然全靠AI“代工”摸鱼？带你看懂当AI开始自己和AI开会，普通人的职场危机真的来了吗？"
+  },
+  {
+    "title_en": "Game Review: Split Fiction ★★★☆☆",
+    "title_cn": "《双人成行》精神续作/分合虚构 ★★★☆☆",
+    "summary_cn": "本文评测了一款旨在与伴侣共同通关的双人合作游戏。玩家将分别扮演Mio和Zoe，因剧情被吸入提取故事的机器中，必须齐心协力解谜。虽然玩法与《双人成行》相似，但整体体验略逊一筹，给出三星评价。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
+    "score": 8,
+    "angle": "适合情侣/夫妻一起玩的合集推荐！盘点那些让你感情升温（或当场分手）的双人合作游戏，把这款新游加入你的周末游戏清单了吗？"
+  },
+  {
+    "title_en": "Simple VM isolation for agents on macOS",
+    "title_cn": "在 macOS 上为 AI 助手提供简单的虚拟机隔离方案",
+    "summary_cn": "作者担心 AI 助手访问 Mac 上的敏感文件（如 SSH 密钥），在权衡了云服务器、完整虚拟机和 Docker 等方案后，最终选择使用轻量且临时的 OrbStack 虚拟机，仅需一行命令即可实现安全隔离。",
+    "source": "rakhim.exotext.com",
+    "url": "https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos",
+    "score": 8,
+    "angle": "拒绝AI偷看隐私！教你用一行命令给Mac里的AI助手装个“防窥沙盒”，小白也能轻松搞定安全隔离！"
+  },
+  {
+    "title_en": "Follow-Up on Last Month’s 1Password Breach",
+    "title_cn": "跟进上个月的 1Password 数据泄露事件",
+    "summary_cn": "本文是由 Michael Tsai 带来的关于上个月 1Password 密码管理器安全泄露事件的最新跟进报道与汇总讨论，引发了科技界和用户对密码管理工具安全性的持续关注与反思。",
+    "source": "daringfireball.net",
+    "url": "https://mjtsai.com/blog/2026/12/28/1password-breach/",
+    "score": 7,
+    "angle": "从普通人日常使用的密码安全切入，以“密码管理软件到底安不安全？”为噱头，教大家如何检查自己的账号是否泄露，并分享防范黑客的实用账号安全设置技巧。"
+  },
+  {
+    "title_en": "Trust in Claude Is Eroding",
+    "title_cn": "人们对Claude的信任正在瓦解",
+    "summary_cn": "首尔大学计算生物学研究员马丁·斯坦内格宣布计划将其实验室撤离Claude。他指责Anthropic利用公开生物数据牟利，却对学术研究施加更多限制，甚至亲自下场与研究者竞争，引发了学术界对AI公司信任危机。",
+    "source": "daringfireball.net",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/",
+    "score": 7,
+    "angle": "当AI巨头开始“抄作业”甚至抢饭碗，我们还能信任它们吗？聊聊科研人员集体逃离Claude背后的行业反噬。"
+  },
+  {
+    "title_en": "[Sponsor] Copilot Money",
+    "title_cn": "[赞助] Copilot Money 财务管理应用",
+    "summary_cn": "[Copilot Money是一款荣获苹果编辑推荐的财务应用，能将消费、预算、投资和净资产整合于一处。其内置的AI助手可自动处理繁琐事务、标记遗漏并解答财务问题，助您轻松重置财务生活。]",
+    "source": "daringfireball.net",
+    "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING",
+    "score": 5,
+    "angle": "[“再见记账软件！苹果编辑推荐的AI管家，如何一键拯救你的钱包？”从年轻人关心的“无痛理财”和“懒人存钱”切入，强调AI自动生成预算和资产总览的省心体验，契合小红书高赞的搞钱与效率工具分享风格。]"
+  },
+  {
+    "title_en": "What happened to Abit motherboards",
+    "title_cn": "升技（Abit）主板怎么了？",
+    "summary_cn": "2008年底，传奇主板制造商升技（Abit）不幸宣告破产倒闭。本文简要探讨了这家曾经辉煌的主板巨头走向没落的原因，指出是多种因素的共同作用最终导致了它的倒闭。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-abit-motherboards",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "In the Bunker With Larry David",
+    "title_cn": "与拉里·大卫在掩体中",
+    "summary_cn": "本文是由迈克·卢皮卡为《生活》杂志撰写的一篇趣味文章，配有布ライアン·卡尔森的精彩照片。文章通过1991年经典美剧《宋飞传》中“红点”这一集的幕后渊源，展现了创作者拉里·大卫的独特魅力与幽默风格。",
+    "source": "daringfireball.net",
+    "url": "https://new.life.com/stories-details/larry-david-golf",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "One-liner for percentile annotations",
+    "title_cn": "百分位数标注的一行代码命令",
+    "summary_cn": "本文分享了一个在终端处理数值数据的实用小技巧。针对假期期间读者难以消化深度技术文章的情况，作者提供了一行简洁的命令行代码，用于快速为每行一个的数字列表生成百分位数标注。",
+    "source": "entropicthoughts.com",
+    "url": "https://entropicthoughts.com/percentile-annotations-oneliner",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Site updates",
+    "title_cn": "网站更新",
+    "summary_cn": "作者在假期期间对网站进行了大量幕后维护，包括优化网页UI和增强各种计算器页面处理极端情况的鲁棒性。虽然这些改动非常低调，普通访客可能无法直接察觉，但它们显著提升了网站的稳定性和整体用户体验。",
+    "source": "johndcook.com",
+    "url": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+    "title_cn": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+    "summary_cn": "处理失败",
+    "source": "daringfireball.net",
+    "url": "https://mbbischoff.com/radars/FB26086302/",
+    "score": 0,
+    "angle": ""
+  }
+]
