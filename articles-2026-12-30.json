@@ -1,0 +1,182 @@
+[
+  {
+    "title_en": "Quoting Helen Toner",
+    "title_cn": "引用海伦·托纳",
+    "summary_cn": "前OpenAI董事海伦·托纳针对谷歌的模糊声明发表看法。她指出，如果谷歌的模型权重未被盗取，应立即澄清；若被证实，这将是头部AI公司首次发生权重失窃事件，引发业界对AI安全的高度担忧。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "score": 8,
+    "angle": "标题可主打“AI界的惊天大案？”，从大厂核心机密失窃、吃瓜群众看戏的角度切入，讨论大模型安全漏洞与科技圈谍战既视感，吸引好奇心与转发。"
+  },
+  {
+    "title_en": "Jarvis",
+    "title_cn": "贾维斯",
+    "summary_cn": "作者利用OpenAI的Skydive语音控制Mac上的拓竹3D打印软件，通过大声描述就能直接建模并发送打印。这种“说啥打啥”的沉浸式体验，让他直呼过瘾，仿佛现实中拥有了钢铁侠的AI助手“贾维斯”。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "score": 8,
+    "angle": "以“把钢铁侠贾维斯搬进现实！”为噱头，主打“动动嘴就能3D打印”的硬核黑科技分享，吸引数码爱好者和DIY发烧友的眼球。"
+  },
+  {
+    "title_en": "‘Clear and Present Danger: The AI Broligarchy’",
+    "title_cn": "AI兄弟寡头政治》",
+    "summary_cn": "若脱离了人类的体验与交互，AI创造的所有财富、效率与商品都将失去其原有的意义与价值。",
+    "source": "daringfireball.net",
+    "url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a",
+    "score": 8,
+    "angle": "AI终将掏空人类社会？”，探讨普通人如何在AI狂潮中找到自身价值。"
+  },
+  {
+    "title_en": "David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions",
+    "title_cn": "红袜队传奇球星大卫·奥 Ortiz 卷入高利贷合作，涉嫌诈骗多米尼加青少年数百万美元",
+    "summary_cn": "红袜队传奇球星大卫·奥尔蒂斯被指控与其家乡多米尼加的一名臭名昭著的高利贷者合作，利用其名气诱骗贫困的棒球少年及家庭陷入掠夺性债务。尽管奥尔蒂斯声称对此毫不知情，但该丑闻已引发广泛关注。",
+    "source": "daringfireball.net",
+    "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com",
+    "score": 8,
+    "angle": "体育巨星塌房！利用名气榨干贫困少年？起底红袜队传奇球星背后的吸血黑幕！"
+  },
+  {
+    "title_en": "I Agree With This Part: ‘Humans Are So Stupid’",
+    "title_cn": "“人类太愚蠢了”",
+    "summary_cn": "Meta公司高管亚历山大·王近日在私密活动中预测，随着AI技术的迅猛发展，未来几年内大厂的技术将彻底颠覆并淘汰创业者，甚至让在场所有人都意识到资本主义是一个错误的追求目标。",
+    "source": "daringfireball.net",
+    "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd",
+    "score": 8,
+    "angle": "资本主义是假的，人类太蠢”制造焦虑与猎奇感，探讨AI时代普通人如何自处。"
+  },
+  {
+    "title_en": "How They Stuff The Animals",
+    "title_cn": "它们是怎么变成毛绒玩具的",
+    "summary_cn": "本文揭秘了看似普通的儿童毛绒玩具背后不为人知的制作过程与行业内幕。从原材料的选择到内部填充物的填充，带您一探究竟，重新认识陪伴我们日常生活的毛绒制品。",
+    "source": "tedium.co",
+    "url": "https://feed.tedium.co/link/15204/17578902/stuffed-animal-history",
+    "score": 7,
+    "angle": "从“你给孩子买的毛绒玩具里面到底塞了什么？”切入，利用家长对孩子健康的关注和对“填充物揭秘”的好奇心，制造反差与焦虑，引发评论区讨论和避坑分享。"
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在你的康道尔 64 (Commodore 64) 上安装应用",
+    "summary_cn": "本文以1986年的复古视角，幽默地介绍了如何在经典家用电脑Commodore 64上“安装应用”（当时称作“程序”）。文章重现了当年需要去书店买杂志、靠手动输入代码来获取新程序的有趣时代。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 7,
+    "angle": "打着“穿越回1986年”的旗号，用当代人无法想象的“买杂志手敲代码”装软件经历做对比，制造强烈的反差萌和怀旧感，极易引发科技爱好者和80/90后的好奇与吐槽。"
+  },
+  {
+    "title_en": "Quoting Amos Wenger",
+    "title_cn": "引用阿莫斯·温格（Amos Wenger）",
+    "summary_cn": "本文引用知名程序员Amos Wenger的观点，探讨了随着年龄增长对编写代码心态的转变。作者不再执着于手写代码的技术细节或无谓争论，而是获得了更高层级的掌控感，实现了从“手艺人程序员”到“发明家”的蜕变。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "Dec '26 Notes",
+    "title_cn": "2026年12月手记",
+    "summary_cn": "作者在经历了一段因学业繁忙而中断的博客长假后，终于回归并带来了月度手记。他分享了近期完成学业后的动态，以及花费比预期更长时间去优化渲染该网站的Common Lisp程序的心路历程。",
+    "source": "susam.net",
+    "url": "https://susam.net/26l.html",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "纽约的风险投资家们需要自爱了",
+    "summary_cn": "本文指出许多纽约风险投资家缺乏自信，盲目讨好鄙视纽约的硅谷巨头。作者呼吁纽约创投圈应重拾文化自信，停止自我矮化，展现出世界级大都市应有的独立底气与傲气。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "The Bull Case for Siri Recap and Live Rewind",
+    "title_cn": "Siri总结与实时回溯的利好观点重述",
+    "summary_cn": "本文指出媒体在报道苹果的Siri总结和实时回溯功能时，过度聚焦于隐私争议，完全忽视了这些AI新功能对残障人士等群体在生活和工作中的实际价值与便利性，呼吁公众进行更全面的视角审视。",
+    "source": "daringfireball.net",
+    "url": "https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "You Can’t Reorder StandBy Faces, Either",
+    "title_cn": "你同样无法重新排序待机显示（StandBy）的表盘",
+    "summary_cn": "继锁屏界面推出四年仍无法调整顺序后，引入三年的待机显示（StandBy）表盘同样无法重新排序。不过作者也乐观地提到，Apple Watch过去也曾无法调整表盘顺序，未来或许仍有改进的希望。",
+    "source": "daringfireball.net",
+    "url": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Why can't you buy eBooks with National Book Tokens?",
+    "title_cn": "为什么你不能用全国图书礼品券买电子书？",
+    "summary_cn": "作者探访多家书店后发现，承载童年回忆的“全国图书礼品券”如今却无法用来购买电子书或绝大部分有声书。这一传统图书礼券在数字阅读时代显得格格不入，暴露出传统出版物代金券在适应数字化转型上的滞后与局限。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "A Brief History of Human Condition",
+    "title_cn": "人类境况简史",
+    "summary_cn": "本文是一篇关于人类发展宏大历史的业余爱好随笔。作者虽非专业历史学家，但通过梳理人类宏观历史脉络，提出了一系列引人入胜且充满惊喜的观点，旨在激发读者对人类过去与命运的好奇心。",
+    "source": "matklad.github.io",
+    "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "LLM vs. MP3 Player",
+    "title_cn": "大语言模型 vs. MP3播放器",
+    "summary_cn": "作者为小儿子购买了一款无说明书的儿童MP3播放器，在尝试将其连接电脑并导入音乐时，引发了关于现代数码设备使用体验与旧时代技术对比的思考。",
+    "source": "blog.jim-nielsen.com",
+    "url": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Building a tiny proof checker",
+    "title_cn": "打造一个迷你的证明检查器",
+    "summary_cn": "本文介绍了当前热门的编程语言Lean，它同时具备代码编写与数学定理证明检查的双重功能。作者通过一个展示蕴含关系传递性的简单实例，带读者一窥这种能够确保软件逻辑绝对正确的奇妙工具。",
+    "source": "bernsteinbear.com",
+    "url": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Datasette video advent calendar retrospective",
+    "title_cn": "Datasette 视频圣诞日历回顾",
+    "summary_cn": "本文回顾了作者在2025（或2026）年12月1日至25日期间，每日发布短视频展示Datasette生态系统新功能的“圣诞日历”项目。在合作伙伴的协助下，他们共完成了25期功能演示视频，全面总结了这一系列科普创作的经验与成果。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "title_cn": "知名安全博客 KrebsOnSecurity.com 迎来 17 岁生日！",
+    "summary_cn": "著名网络安全博客 KrebsOnSecurity 近日迎来 17 周年庆。尽管过去一年网络安全形势动荡、发文量较以往减少，但该博客在 2026 年却吸引了创纪录的读者浏览量。作者向所有新老读者及批评者表达了感谢。",
+    "source": "krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "This Week in Source Control: 30 December 2026",
+    "title_cn": "2026年12月30日",
+    "summary_cn": "本文汇总了本周版本控制与代码托管平台（Forge）的最新动态，涵盖各类软件发布、安全公告及行业深度文章，帮助开发者快速掌握全球版本控制生态在年末的关键更新与技术趋势。",
+    "source": "nesbitt.io",
+    "url": "https://nesbitt.io/2026/12/30/this-week-in-source-control.html",
+    "score": 2,
+    "angle": ""
+  },
+  {
+    "title_en": "Windows for Workgroups 3.11",
+    "title_cn": "Windows工作组版 3.11",
+    "summary_cn": "本文介绍了1993年底发布的Windows for Workgroups 3.11。作为Windows 3.1的小幅升级版，它是在Windows 95问世前夕，面对IBM OS/2等32位操作系统的市场竞争压力下推出的过渡性产品。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/windows-for-workgroups-3-11/?utm_source=rss&utm_medium=rss&utm_campaign=windows-for-workgroups-3-11",
+    "score": 2,
+    "angle": ""
+  }
+]
