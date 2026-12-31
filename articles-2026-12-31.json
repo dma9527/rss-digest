@@ -1,0 +1,119 @@
+[
+  {
+    "title_en": "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+    "title_cn": "SpaceX是如何蒸馏Claude来训练Grok编程能力的",
+    "summary_cn": "根据《纽约时报》报道，知情人士透露SpaceX内部的工程师和数据标注员长期将Anthropic的Claude模型回答与Grok进行对比，甚至直接将Claude的输出上传到Grok中用于训练编程任务，涉嫌“抄袭”竞争对手AI。",
+    "source": "daringfireball.net",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3",
+    "score": 8,
+    "angle": "“内幕曝光！马斯克的AI也是‘抄’出来的？硅谷大厂竟也靠‘偷师’学艺”，结合大厂打工人日常对比AI的痛点，引发对AI训练内幕和“知识产权”边界的热议。"
+  },
+  {
+    "title_en": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+    "title_cn": "将旧电视升级为蓝牙功能的 ES-BT30 评测 ★★★★☆",
+    "summary_cn": "本文介绍了一款售价仅14英镑的Essager ES-BT30蓝牙适配器。通过将其3.5毫米音频插头插入电视或其他设备的耳机孔，就能轻松让没有蓝牙功能的“老古董”设备秒变智能，实现无线连接，是一个低成本提升生活品质的好物。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/",
+    "score": 8,
+    "angle": "聚焦“百元内提升租房/健身幸福感”或“闲置老电视改造”，用“花小钱办大事”、“14英镑让旧家电重获新生”等痛点切入，吸引追求高性价比和精致生活的年轻群体。"
+  },
+  {
+    "title_en": "How to install an app on your Commodore 64",
+    "title_cn": "如何在你的康道尔64（Commodore 64）上安装一个应用程序",
+    "summary_cn": "本文带你梦回1986年，幽默地重现了在经典复古电脑Commodore 64上“安装App（当时称作程序）”的过程。当时没有应用商店和一键下载，用户必须去书店购买刊载了代码的杂志，体验硬核又怀旧的极客浪漫。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+    "score": 7,
+    "angle": "穿越回1986年买杂志敲代码！带你看看没有App Store的年代，老一辈网民是怎么玩电脑的？赛博朋克不如复古朋克！"
+  },
+  {
+    "title_en": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+    "title_cn": "树莓派 5 上的网络唤醒功能（仅限 macOS）",
+    "summary_cn": "随着 Pectin 和 Project Malum 项目的更新，树莓派 5 在运行 macOS 时现已正式支持睡眠和网络唤醒（Wake-on-LAN）功能，这进一步提升了黑苹果在树莓派硬件上的实用性和可玩性。",
+    "source": "jeffgeerling.com",
+    "url": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+    "score": 6,
+    "angle": ""
+  },
+  {
+    "title_en": "A metaverse for the rest of us",
+    "title_cn": "普通人的元宇宙",
+    "summary_cn": "本文回顾了20世纪90年代初，作者与朋友受《毁灭战士》和小说《雪崩》启发，尝试利用游戏WAD文件低成本构建属于普通人的元宇宙的构想与探索。",
+    "source": "gilesthomas.com",
+    "url": "https://www.gilesthomas.com/2026/12/the-world-wide-wad",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+    "title_cn": "[联邦政府应对建筑规范进行成本效益分析]",
+    "summary_cn": "[美国国家公路交通安全管理局（NHTSA）于2024年发布新规，强制要求轻型汽车配备自动紧急制动系统。本文以此为例，探讨了政府在推行强制性标准时，进行科学的成本效益分析的重要性。]",
+    "source": "construction-physics.com",
+    "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+    "score": 5,
+    "angle": "[无]"
+  },
+  {
+    "title_en": "Kieran Healy: ‘Cars and Income in New York City’",
+    "title_cn": "‘纽约市的汽车与收入’",
+    "summary_cn": "本文介绍了基兰·希利关于纽约市汽车拥有量与收入关系的数据可视化分析。研究发现纽约富人阶层普遍无车，而史泰登岛则与美国其他地区相似，作者甚至幽默地建议将其划归新泽西州。",
+    "source": "daringfireball.net",
+    "url": "https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "I was about to delete Ladybird, but they added extensions",
+    "title_cn": "我本来打算删掉Ladybird浏览器，直到他们加入了扩展功能",
+    "summary_cn": "作者最初因看好开源浏览器Ladybird的性能而尝试使用，虽然启动速度极快，但在运行复杂网页时表现迟缓，一度让作者萌生卸载念头，直到新扩展功能的加入改变了这一局面。",
+    "source": "idiallo.com",
+    "url": "https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Apple II+ discontinued December 31, 1982",
+    "title_cn": "苹果 II+ 于 1982 年 12 月 31 日停产",
+    "summary_cn": "本文简要介绍了苹果公司早期经典电脑Apple II+。作为初代Apple II的继承者，该机于1979年6月发布，在经历约38万台的销量后，最终于1982年12月31日正式宣告停产。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/apple-ii-discontinued-december-31-1982/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ii-discontinued-december-31-1982",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "How software development lost its way, and how we can continue to make serious software",
+    "title_cn": "软件开发是如何误入歧途的，以及我们如何才能继续构建严肃的软件",
+    "summary_cn": "本文作者对当前软件开发行业的衰落表达了深深的担忧与哀悼。随着大量从业者转向AI代理等新兴领域，传统的“严肃软件 development”正面临消亡的边缘。作者呼吁同行深入阅读全文，反思行业现状，并探讨在浪潮中如何坚守和继续创造真正严肃的软件。",
+    "source": "berthub.eu",
+    "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+    "title_cn": "与斯科特·赫尔姆在挪威山间木屋连线直播",
+    "summary_cn": "本期周报在挪威山间的木屋中录制，回顾了今年网络安全领域面临的空前挑战。安全专家斯科特·赫尔姆将揭秘近期发生的令人震惊的严重安全事件，带大家盘点这一年网络安全行业的惊险时刻与深刻教训。",
+    "source": "troyhunt.com",
+    "url": "https://www.troyhunt.com/weekly-update-536/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "NYC’s venture capitalists need to love themselves",
+    "title_cn": "纽约的风险投资人需要自信一点",
+    "summary_cn": "许多优秀的纽约投资人过度贬低自己，盲目迎合那些对纽约充满偏见的硅谷巨头。作者呼吁纽约风投界找回自我价值与自信，挺直腰杆发展本地科技生态。",
+    "source": "anildash.com",
+    "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Notes from December 2026",
+    "title_cn": "2026年12月手记",
+    "summary_cn": "本文是作者2026年12月的年度总结与个人动态分享。文中回顾了过去一年的不容易，并盘点了他本月的最新创作，包括一篇探讨JavaScript与Java其实非常相似的趣味技术文章，记录了程序员的工作与思考。",
+    "source": "evanhahn.com",
+    "url": "https://evanhahn.com/notes-from-december-2026/",
+    "score": 2,
+    "angle": ""
+  }
+]
