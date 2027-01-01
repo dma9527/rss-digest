@@ -1,0 +1,128 @@
+[
+  {
+    "title_en": "Quoting Ben Collins",
+    "title_cn": "引用本·柯林斯",
+    "summary_cn": "当某篇文章、歌曲或电影触动自己时，会努力联系创作者表达感谢。这不仅能让创作者的一天变得美好，也打破了“创作者早已被赞美淹没”的普遍误解，倡导了积极传递善意的生活方式。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "score": 8,
+    "angle": "模仿博主“反向输出正能量”的人设。切入角度可以是大胆对喜欢的宝藏博主、小众作者发私信夸奖，晒出他们的温暖回复，引发粉丝对“数字世界真诚互动”的共鸣与效仿。"
+  },
+  {
+    "title_en": "Moral mazes in big tech companies",
+    "title_cn": "大型科技公司的道德迷宫",
+    "summary_cn": "本文介绍了罗伯特·杰卡尔的著作《道德迷宫》，该书深入剖析了大公司内部的运作机制、管理层的行为动机及心理影响。作者坦言，这本书对其公开写作产生了最深远的影响，揭示了复杂的职场生态与人性困境。",
+    "source": "seangoedecke.com",
+    "url": "https://seangoedecke.com/moral-mazes/",
+    "score": 8,
+    "angle": "职场打工人必看！大厂内部究竟是如何逼疯年轻人的？用经典社会学书籍《道德迷宫》揭秘大厂晋升潜规则、甩锅文化与办公室政治，带你看清职场真实的利益博弈，拒绝精神内耗。"
+  },
+  {
+    "title_en": "★ The Ten Badge Commandments",
+    "title_cn": "★ 徽章十诫",
+    "summary_cn": "本文吐槽了数码设备上无法消除的未读红点徽章。作者每天早上看到这个莫名其妙的数字都感到烦躁，却又无从下手将其消除，生动展现了强迫症用户面对系统通知时的崩溃与无奈。",
+    "source": "daringfireball.net",
+    "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+    "score": 8,
+    "angle": "现代人的科技焦虑与强迫症共鸣，以“如何摆脱手机红点折磨”为切入点，引发用户在评论区疯狂吐槽自己的强迫症瞬间。"
+  },
+  {
+    "title_en": "Grok 5 and River-1-Base",
+    "title_cn": "Grok 5 与 River-1-Base",
+    "summary_cn": "本文报道了在2026年最后一天，两家AI实验室压轴发布的两款全新模型。其中SpaceX旗下更名后的超人工智能实验室（SpaceX Super Intelligence）抢先发布了备受关注的Grok 5。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "score": 7,
+    "angle": "盘点2026年AI圈的“疯狂内卷”！年末最后一天还要压轴发模型的Grok 5到底香不香？普通人离真正的“超人工智能（SI）”还有多远？"
+  },
+  {
+    "title_en": "My ears are getting worse and disk space is getting more expensive",
+    "title_cn": "我的耳朵越来越背了，而硬盘空间却越来越贵了",
+    "summary_cn": "作者从2002年拥有第一台128MB的MP3谈起，回忆了当年因硬盘宝贵而压缩音乐比特率的经历。文章借此幽默地探讨了技术发展与个人感官变化的交替，引发读者对数字存储变迁与岁月流逝的共鸣。",
+    "source": "shkspr.mobi",
+    "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+    "score": 7,
+    "angle": "从“时代的眼泪”切入，盘点我们当年省吃俭用买MP3、把音乐压缩成渣音质的青春回忆，引发一波90后的集体怀旧，同时顺势探讨现代人手机内存焦虑与耳朵听力退化的扎心现状。"
+  },
+  {
+    "title_en": "Agents Don’t Hallucinate",
+    "title_cn": "智能体不会产生幻觉",
+    "summary_cn": "本文探讨了大语言模型（LLM）的能力边界，指出LLM擅长所有适合上下文学习的任务。作者认为，通过初始提示词或对话中的工具调用，模型能够根据当前输入灵活调整行为，这意味着许多所谓的“模型缺陷”其实源于使用方式。",
+    "source": "lucumr.pocoo.org",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "score": 7,
+    "angle": "颠覆认知！别再怪AI胡说八道了，原来是你不会用？教你一招让大模型乖乖听话！"
+  },
+  {
+    "title_en": "My 2026 Web Traffic",
+    "title_cn": "我的2026年网站流量",
+    "summary_cn": "作者回顾了2026年的内容创作与网站流量数据。尽管全年发布了101篇博客和部分日常短文，核心博客的浏览量较2025年大幅下滑至约三分之一，但由于某种原因，全站总流量却实现逆势翻倍，从900多万跃升至1800多万。",
+    "source": "idiallo.com",
+    "url": "https://idiallo.com/blog/my-2026-web-traffic",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "You Were Never Getting That Job",
+    "title_cn": "你根本就得不到那份工作",
+    "summary_cn": "本文揭露了招聘网站LinkedIn上许多工作岗位形同虚设的真相。实际上，公司发布这些职位往往只是为了走公司内部晋升或特定政策的流程，根本没有对外招聘真实候选人的意图。",
+    "source": "idiallo.com",
+    "url": "https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job",
+    "score": 5,
+    "angle": "以“打工人内幕揭秘”切入，探讨为什么在招聘软件上疯狂投递却总是石沉大海，引发求职者的强烈共鸣和情绪宣泄。"
+  },
+  {
+    "title_en": "Introducing OoOpsie",
+    "title_cn": "我的退休项目“乱序CPU可视化工具”提前面世了",
+    "summary_cn": "本文介绍了作者的退休项目——一个名为 OoOpsie 的乱序执行（Out-of-Order）CPU 可视化工具。这个原本计划在退休后才完成的项目意外提前面世，旨在通过可视化方式展现复杂芯片内部的运行机制。",
+    "source": "xania.org",
+    "url": "http://xania.org/202701/introducing-ooopsie?utm_source=feed&utm_medium=rss",
+    "score": 5,
+    "angle": ""
+  },
+  {
+    "title_en": "unkernel",
+    "title_cn": "编译为 WebAssembly 的真实 Linux 内核",
+    "summary_cn": "unkernel 是由知名开源开发者 Pooya Parsa 推出的新项目。它将真正的 Linux 内核编译成了 WebAssembly（Wasm），为在浏览器和 Web 环境中运行底层系统开辟了全新的想象空间。",
+    "source": "simonwillison.net",
+    "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Books I Enjoyed In 2026H2",
+    "title_cn": "我在2026年下半年喜欢的书",
+    "summary_cn": "本文分享了作者在2026年下半年阅读并喜爱的一系列书籍清单。虽然具体书单内容未在文中详细展开，但这类个人阅读总结通常能为书迷们提供高质量的冷门佳作或畅销好书推荐，激发读者的阅读兴趣。",
+    "source": "borretti.me",
+    "url": "https://borretti.me/article/books-i-enjoyed-in-2026h2",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Summary of reading: October - December 2026",
+    "title_cn": "2026年10月至12月阅读总结",
+    "summary_cn": "本文记录了作者在2026年第四季度的阅读书目，重点推荐了约翰·D·克拉克所著的经典液体火箭推进剂发展史《点火！》。该书兼具专业教科书的密度与生动幽默的文笔，极具阅读价值。",
+    "source": "eli.thegreenplace.net",
+    "url": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+    "score": 4,
+    "angle": ""
+  },
+  {
+    "title_en": "Al Alcorn born January 1, 1948",
+    "title_cn": "艾尔·阿尔康出生于1948年1月1日",
+    "summary_cn": "本文简要介绍了雅达利（Atari）首位全职工程师艾尔·阿尔康（Al Alcorn）的生平。他于1948年元旦出生，曾为公司发展做出重要贡献，随后在公司管理层变动后离职。",
+    "source": "dfarq.homeip.net",
+    "url": "https://dfarq.homeip.net/al-alcorn-born-january-1-1948/?utm_source=rss&utm_medium=rss&utm_campaign=al-alcorn-born-january-1-1948",
+    "score": 3,
+    "angle": ""
+  },
+  {
+    "title_en": "Flask in 2026",
+    "title_cn": "Flask in 2026",
+    "summary_cn": "处理失败",
+    "source": "miguelgrinberg.com",
+    "url": "https://blog.miguelgrinberg.com/post/flask-in-2026",
+    "score": 0,
+    "angle": ""
+  }
+]
